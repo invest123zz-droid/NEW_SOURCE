@@ -1,18 +1,18 @@
 {
- "date": "2026-11-27",
- "headline": "STI rose 0.6% to 4,962.64 on Thursday, shaking off the US tariff plan; banks and REITs rebounded, Seatrium fell a fifth day. Asia and Europe bounced as AI stocks recovered while the US was shut for Thanksgiving; US trades a half day Friday. Brent near US$91; a Dec Fed hike stays live.",
+ "date": "2026-11-30",
+ "headline": "STI rose 0.66% on Friday to 4,995.23, just under 5,000, led by banks and UOL; Seatrium fell again. Wall Street had its best week since April 2025 (S&P 500 +5.6%) as chips rebounded, but US yields rose (10-year 4.93%) and traders lean to a December Fed hike.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news; the broad market rebounded on Thursday but one day does not set a direction."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No new telco news. Singtel goes ex-dividend (S$0.09) on 30 Nov, which usually lowers the price by about the dividend on that day.",
+   "why": "Singtel opened Friday up about 1.2% at S$4.30; no new telco news.",
    "stocks": [
     "Z74"
    ]
@@ -21,31 +21,31 @@
    "sector": "Consumer Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news; the proposed US Section 301 tariff of up to 20% is a later risk for goods exporters, with nothing before early 2027."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news; local inflation stays low, which keeps cost pressure mild."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news; US tariff plans are a mild risk for trade-linked distributors next year."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Electronic Technology",
    "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "Chip stocks bounced in Asia on Thursday after the AI sell-off, but Nvidia fell another 3.9% on Wednesday and electronics are about 45% of Singapore's US exports exposed to the tariff plan. Too mixed to call.",
+   "chance": "about 50% up, low confidence",
+   "why": "US chip stocks rebounded hard (Philadelphia semiconductor index +4.7% Friday) and Asia tech rallied, but trading was thin and Washington is tightening access to advanced AI chips. Too mixed to call for a month.",
    "stocks": [
     "V03",
     "AWX",
@@ -56,108 +56,99 @@
    "sector": "Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Brent rose 0.5% to about US$91 on Strait of Hormuz shipping tension, but oil has swung widely; no clear month-long direction."
+   "why": "No reliable fresh oil price news found for the weekend; no clear month-long direction."
   },
   {
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 55% up, low confidence",
-   "why": "DBS, OCBC and UOB rose 0.6-0.9% and REITs led the STI (MPACT, MIT +1.8%) on Thursday. A US Fed hike in December is still seen as live after hot PCE inflation, which caps REITs.",
+   "why": "DBS +0.5%, OCBC +0.7%, UOB +1.0% and UOL +2.2% on Friday. Rising US yields and a possible December Fed hike help bank margins but weigh on REITs, so the sector is split.",
    "stocks": [
     "D05",
     "O39",
     "U11",
-    "N2IU",
-    "ME8U"
+    "U14"
    ]
   },
   {
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news; healthcare and medical devices are about 15% of goods exposed to the proposed US tariff, but nothing applies before early 2027."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 45% up, low confidence",
-   "why": "Seatrium fell for a fifth day (-3.7% to S$1.31) after cutting yards from 15 to 11 and about 220 jobs; Morgan Stanley's target is S$1.16. Other engineers such as Keppel and ST Engineering rose.",
+   "why": "Seatrium was the worst STI stock on Friday (-1.5% to S$1.29) and fell through the week; no new news to end the slide.",
    "stocks": [
-    "5E2",
-    "BN4"
+    "5E2"
    ]
   },
   {
    "sector": "Miscellaneous",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news."
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "Petrochemicals are about 28% of Singapore goods exposed to the proposed US tariff of up to 20% (10% with a deal); comments close 5 Jan, so this is a slow-moving risk."
+   "chance": "about 50% up, low confidence",
+   "why": "No sector-specific news since Friday; the broad market mood is positive after a strong week abroad, but one week does not set a month's direction."
   },
   {
    "sector": "Producer Manufacturing",
-   "view": "down",
-   "chance": "about 40% up, low confidence",
-   "why": "The US Section 301 plan of up to 20% on Singapore goods is a headwind for equipment and component exporters, though analysts note it largely restores earlier tariff levels and starts no earlier than 2027.",
-   "stocks": [
-    "S63"
-   ]
+   "view": "neutral",
+   "chance": "about 45% up, low confidence",
+   "why": "No new news; US tariff plans reported earlier remain a slow-moving risk for exporters."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No sector-specific news."
+   "why": "No Singapore news; US Black Friday shopping was strong, which says little about local retailers."
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No Singapore-specific news; global AI stocks rebounded Thursday in Asia and Europe after two days of heavy selling, but the mood is fragile."
+   "why": "No Singapore-specific news; global AI stocks rebounded strongly last week, but analysts warn the sell-off may not be over."
   },
   {
    "sector": "Transportation",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Singapore Airlines fell 1.7% and SATS 0.6% on Thursday with no clear news; high oil (Brent about US$91) is a cost headwind.",
+   "why": "Singapore Airlines opened Friday at S$6.87 with no clear news; no sector driver found.",
    "stocks": [
-    "C6L",
-    "S58"
+    "C6L"
    ]
   },
   {
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No new sector news; Sembcorp Industries was flat on Thursday.",
-   "stocks": [
-    "U96"
-   ]
+   "why": "No new sector news; US utilities were the weakest sector on Friday as yields rose."
   }
  ],
  "avoid": {},
  "sources": [
-  "https://longbridge.com/en/news/306903357",
-  "https://www.kucoin.com/news/flash/sti-rises-0-65-to-4-962-64-as-banks-and-reits-rebound",
-  "https://www.bnnbloomberg.ca/markets/2026/11/26/global-stocks-rise-and-tech-shares-rebound-as-us-closes-for-thanksgiving/",
-  "https://longbridge.com/en/news/306837519",
-  "https://thekopinotes.com/articles/news/singapore-us-section-301-tariff-2026/"
+  "https://longbridge.com/en/news/307010657",
+  "https://thelibraryestate.com/singapore-markets-closing-report-nov-27-2026/",
+  "https://www.businesstoday.com.my/2026/11/27/singapore-market-finds-its-footing-with-sti-up-12-points/",
+  "https://nglobenews.com/en/article/us-stocks-black-friday-close-best-week-2026-11-27",
+  "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
  ]
 }
