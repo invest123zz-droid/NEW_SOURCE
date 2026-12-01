@@ -1,38 +1,156 @@
-{"date": "2026-11-30",
- "headline": "Stocks start December after the best week since April 2025 (S&P 500 +5.6%, chips led). A 25 bp Fed hike on Dec 9 is priced near 90-97%. Busy week: ISM and JOLTS Tue, Nvidia CEO hearings Dec 1-3, jobs report Fri. Brent near $95, set for a monthly loss as Gulf supply recovers.",
+{
+ "date": "2026-12-01",
+ "headline": "Stocks ended a weak November (S&P 500 -3.1%, worst November since 2008) with a Monday bounce: S&P +0.65%, Nasdaq +1.45%, led by Alphabet, AI and memory chips. A 25 bp Fed hike on Dec 9 is fully priced. ISM and JOLTS today, Nvidia CEO in Congress this week, jobs report Friday.",
  "sectors": [
-  {"sector": "Commercial Services", "view": "neutral", "chance": "about 50/50, low confidence", "why": "No clear sector news. The expected December Fed hike is a mild headwind that is already priced in."},
-  {"sector": "Communications", "view": "neutral", "chance": "about 50/50, low confidence", "why": "No specific telecom news. The 10-year yield rose to 4.94% on Friday, which weighs a little on dividend payers."},
-  {"sector": "Consumer Durables", "view": "down", "chance": "about 55% down, low confidence", "why": "A December Fed hike is almost fully priced, keeping loan costs high for cars and homes, and new US tariffs proposed on many partners raise import costs.", "stocks": ["TSLA"]},
-  {"sector": "Consumer Non-Durables", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Defensive names lagged in Friday's rally as money went back to tech. No clear month-long driver either way."},
-  {"sector": "Consumer Services", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Black Friday online sales were about $13.1B, up about 11%, a decent start to the holidays, but higher rates squeeze consumers. Mixed picture."},
-  {"sector": "Distribution Services", "view": "neutral", "chance": "about 50/50, low confidence", "why": "No clear sector news. Tariff plans could lift costs for wholesalers but the effect is unclear."},
-  {"sector": "Electronic Technology", "view": "up", "chance": "about 55% up, low confidence", "why": "Chip stocks led last week's rebound (Philadelphia chip index +4.7% Friday; Micron, Sandisk, Coherent up strongly). Nvidia's Congress hearings Dec 1-3 and Marvell results Tuesday can swing the group.", "stocks": ["MU", "SNDK", "COHR", "AVGO"]},
-  {"sector": "Energy Minerals", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Oil is heading for its first monthly loss since June as Gulf shipments recover and OPEC+ delayed quota decisions to 2027, but tanker attacks near Hormuz and Saudi sites keep war risk alive."},
-  {"sector": "Finance", "view": "neutral", "chance": "about 50/50, low confidence", "why": "A Fed hike helps bank lending margins, but a jumpy market (VIX near 24) and the jobs report Friday could cut either way."},
-  {"sector": "Health Services", "view": "neutral", "chance": "about 50/50, low confidence", "why": "No clear sector news. Health care was among the weakest sectors in Friday's broad rally."},
-  {"sector": "Health Technology", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Health care lagged on Friday. Vertex fell about 5% after the FDA extended review of a kidney drug to Feb 2027, but that is company news, not a sector trend."},
-  {"sector": "Industrial Services", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Pipeline deal talk (Targa reportedly in talks to buy Kinetik) is stock-specific. No clear sector direction.", "stocks": ["KNTK"]},
-  {"sector": "Miscellaneous", "view": "neutral", "chance": "about 50/50, low confidence", "why": "No clear news for this group."},
-  {"sector": "Non-Energy Minerals", "view": "up", "chance": "about 55% up, low confidence", "why": "Gold rose about 3.7% to near $3,670 and silver about 9% on Friday on war risk in the Gulf, which supports miners. Metals swing hard, so confidence is low."},
-  {"sector": "Process Industries", "view": "neutral", "chance": "about 50/50, low confidence", "why": "No clear sector news. Softer oil prices ease input costs a little, tariffs push the other way."},
-  {"sector": "Producer Manufacturing", "view": "neutral", "chance": "about 50/50, low confidence", "why": "October ISM manufacturing was strong at 55.5; the November reading comes Tuesday. Higher rates and tariffs are headwinds. Wait for the data."},
-  {"sector": "Retail Trade", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Black Friday online sales grew about 11% and Amazon rose about 4% Friday, but Kroger, Dollar General and Ulta report this week and higher rates weigh on shoppers.", "stocks": ["AMZN"]},
-  {"sector": "Technology Services", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Software sold off recently. Salesforce and Snowflake report Wednesday and Okta, MongoDB Tuesday, which will set the tone. No clear direction before then."},
-  {"sector": "Transportation", "view": "neutral", "chance": "about 50/50, low confidence", "why": "Lower oil this month helps fuel costs, but tariffs weigh on freight volumes. No clear direction."},
-  {"sector": "Utilities", "view": "down", "chance": "about 55% down, low confidence", "why": "A Fed hike is almost certain on Dec 9 and the 10-year yield climbed back to 4.94%, which makes bond-like dividend stocks less attractive. Utilities were the weakest sector Friday."}
+  {
+   "sector": "Commercial Services",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No clear sector news. The fully priced December Fed hike is a mild headwind already known to the market."
+  },
+  {
+   "sector": "Communications",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No specific telecom news. The 10-year yield near 4.95% weighs a little on dividend-paying telecoms."
+  },
+  {
+   "sector": "Consumer Durables",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "A report of Tesla-SpaceX merger talks lifted Tesla over 3%, but a near-certain Fed hike keeps car and home loan costs high. Mixed.",
+   "stocks": [
+    "TSLA"
+   ]
+  },
+  {
+   "sector": "Consumer Non-Durables",
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "Consumer staples were the weakest S&P sector on Monday as money rotated back into AI and chips, and higher rates hurt slow-growing dividend names."
+  },
+  {
+   "sector": "Consumer Services",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Black Friday online spending hit a record $13.1B (+11%) and Cyber Monday is seen up 7-10%, but the Fed hike squeezes household budgets. Mixed picture."
+  },
+  {
+   "sector": "Distribution Services",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No clear sector news since the last close."
+  },
+  {
+   "sector": "Electronic Technology",
+   "view": "up",
+   "chance": "about 55% up, low confidence",
+   "why": "Memory and storage chips jumped (Seagate and Western Digital about +10%, Micron and Sandisk up) and the chip index rose about 3% after a 14% November drop. Nvidia hearings in Congress this week add risk.",
+   "stocks": [
+    "MU",
+    "STX",
+    "WDC",
+    "SNDK",
+    "AVGO"
+   ]
+  },
+  {
+   "sector": "Energy Minerals",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Brent fell about 19% in November as Gulf exports recovered, and OPEC+ failed to agree on key issues. Hormuz shipping attacks still support prices. No clear one-month direction."
+  },
+  {
+   "sector": "Finance",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "A fully priced December hike and a 10-year yield near 4.95% help bank margins but hurt credit and loan demand. No clear direction."
+  },
+  {
+   "sector": "Health Services",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No clear sector news since the last close."
+  },
+  {
+   "sector": "Health Technology",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No broad sector news; single-stock trial results only."
+  },
+  {
+   "sector": "Industrial Services",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Oil field activity follows oil, which fell sharply in November but steadied on Monday. No clear direction."
+  },
+  {
+   "sector": "Miscellaneous",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No clear news for this group."
+  },
+  {
+   "sector": "Non-Energy Minerals",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Gold eased about 0.4% to near $3,625-3,650 as yields stayed high. No clear month-long driver."
+  },
+  {
+   "sector": "Process Industries",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No clear sector news since the last close."
+  },
+  {
+   "sector": "Producer Manufacturing",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Industrials were among Monday's leaders, but today's ISM manufacturing report could swing the picture. Wait for the data."
+  },
+  {
+   "sector": "Retail Trade",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Record Black Friday online sales and a firm Cyber Monday forecast help, but online gains may come at the expense of store traffic and rates are rising. Mixed.",
+   "stocks": [
+    "AMZN"
+   ]
+  },
+  {
+   "sector": "Technology Services",
+   "view": "up",
+   "chance": "about 55% up, low confidence",
+   "why": "Alphabet rose about 7% on AI search plans, cybersecurity names (Palo Alto about +10%, CrowdStrike +8%) and AI cloud names (CoreWeave about +9%) rebounded after a sharp November selloff.",
+   "stocks": [
+    "GOOGL",
+    "PANW",
+    "CRWD",
+    "CRWV"
+   ]
+  },
+  {
+   "sector": "Transportation",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Lower oil in November cuts fuel costs, but freight demand news is thin. No clear direction."
+  },
+  {
+   "sector": "Utilities",
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "The Fed is expected to raise rates on Dec 9 with a 10-year yield near 4.95%, which tends to weigh on high-dividend utilities, and money is rotating back into tech."
+  }
  ],
- "avoid": {
-  "NVDA": "CEO Jensen Huang faces House interviews Dec 1 and a Senate Banking hearing Dec 3 over export controls and possible chip diversion to China, after his resignation and reinstatement; headline risk is high.",
-  "VRTX": "The FDA extended its review of povetacicept to no later than Feb 28, 2027, and the stock fell about 5% on Friday."
- },
+ "avoid": {},
  "sources": [
-  "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-  "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/",
-  "https://marketsunrise.com/editions/2026-11-29/",
-  "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/",
-  "https://ctcnews.ca/2026/11/29/stock-market-december-2026-outlook-key-dates/",
-  "https://www.washingtontimes.com/news/2026/nov/23/sen-tim-scott-announces-hearing-nvidia-ceo-jensen-huang-amid-scandal/",
-  "https://www.tradingview.com/news/cnbctv:a472b5287094b:0/",
-  "https://finscans.com/news/2026/11/30/oil-prices-set-for-november-loss-as-wti-trades-at-8414-and"
- ]}
+  "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24",
+  "http://www.kitco.com/news/off-the-wire/2026-11-30/wall-street-climbs-alphabet-and-other-ai-stocks-rebound",
+  "https://que.com/wall-street-closes-its-worst-november-since-2008-on-a-high-note-as-ai-stocks-lead-the-rebound/",
+  "https://www.schwab.com/learn/story/stock-market-update-open",
+  "https://optionsoracle.substack.com/p/nvidia-slips-the-rest-of-the-chips",
+  "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+  "https://political.org/2026/11/30/oil-rises-more-than-1-as-hormuz-shipping-attacks-offset-supply-glut-fears/",
+  "https://wisevoter.com/world/2026/12/01/brent-crude-falls-november-opec-deadlock"
+ ]
+}
