@@ -1,88 +1,92 @@
 {
- "date": "2026-12-01",
- "headline": "Stocks ended a weak November (S&P 500 -3.1%, worst November since 2008) with a Monday bounce: S&P +0.65%, Nasdaq +1.45%, led by Alphabet, AI and memory chips. A 25 bp Fed hike on Dec 9 is fully priced. ISM and JOLTS today, Nvidia CEO in Congress this week, jobs report Friday.",
+ "date": "2026-12-02",
+ "headline": "Stocks extended the rebound on Tuesday: S&P 500 +0.81% to 7,404, Nasdaq +1.31%, led by chips and AI. Strong ISM (55.4) and job openings (7.7M) pushed the 10-year yield back above 5%, and oil jumped about 5% on Hormuz tanker attacks. Fed hike Dec 9 near certain; jobs report Friday.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. The fully priced December Fed hike is a mild headwind already known to the market."
+   "why": "No clear sector news. Strong job openings and a near-certain Fed hike on Dec 9 are known and mostly priced in."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No specific telecom news. The 10-year yield near 4.95% weighs a little on dividend-paying telecoms."
+   "why": "Communication services led on Tuesday, mostly on big internet names, but telecoms carry debt and the 10-year yield is back near 5%. Mixed."
   },
   {
    "sector": "Consumer Durables",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "A report of Tesla-SpaceX merger talks lifted Tesla over 3%, but a near-certain Fed hike keeps car and home loan costs high. Mixed.",
-   "stocks": [
-    "TSLA"
-   ]
+   "why": "No clear sector news. A 10-year yield near 5% and a coming Fed hike keep car and home loan costs high."
   },
   {
    "sector": "Consumer Non-Durables",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Consumer staples were the weakest S&P sector on Monday as money rotated back into AI and chips, and higher rates hurt slow-growing dividend names."
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No fresh sector news. Higher yields and money rotating into AI and chips weigh on staples, but that was already in yesterday's view."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Black Friday online spending hit a record $13.1B (+11%) and Cyber Monday is seen up 7-10%, but the Fed hike squeezes household budgets. Mixed picture."
+   "why": "Job openings rose to about 7.7 million, the most since 2024, which supports spending, but higher oil and rates squeeze households. Mixed."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news since the last close."
+   "why": "Health care distributors fell (Cardinal Health about -5.5%) with the health sector, but there is no clear sector-wide news."
   },
   {
    "sector": "Electronic Technology",
    "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "Memory and storage chips jumped (Seagate and Western Digital about +10%, Micron and Sandisk up) and the chip index rose about 3% after a 14% November drop. Nvidia hearings in Congress this week add risk.",
+   "chance": "about 60% up, medium confidence",
+   "why": "Chips led again: the chip index rose about 4-5%, AMD about +8% on a reported Waymo deal, Dell about +7.5% on AI server demand, Nvidia +2.7%. Huang testifies in the Senate Thursday, a risk.",
    "stocks": [
-    "MU",
-    "STX",
-    "WDC",
-    "SNDK",
-    "AVGO"
+    "NVDA",
+    "AMD",
+    "DELL",
+    "MU"
    ]
   },
   {
    "sector": "Energy Minerals",
-   "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Brent fell about 19% in November as Gulf exports recovered, and OPEC+ failed to agree on key issues. Hormuz shipping attacks still support prices. No clear one-month direction."
+   "view": "up",
+   "chance": "about 55% up, low confidence",
+   "why": "Oil jumped about 5% on Tuesday (Brent near $95, WTI near $86) after Iran said three tankers struck mines in the Strait of Hormuz. Supply is still ample, so the gain can fade.",
+   "stocks": [
+    "XOM",
+    "CVX",
+    "COP"
+   ]
   },
   {
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "A fully priced December hike and a 10-year yield near 4.95% help bank margins but hurt credit and loan demand. No clear direction."
+   "why": "Banks fell about 0.8% as yields rose, while Robinhood rose about 6.5% on weekend trading plans. A Fed hike helps margins but hurts loan demand. Mixed.",
+   "stocks": [
+    "HOOD"
+   ]
   },
   {
    "sector": "Health Services",
-   "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news since the last close."
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "Health care was the weakest group on Tuesday (about -1.4%), with hospitals and health insurers down about 3%. No single cause was given, so confidence is low."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No broad sector news; single-stock trial results only."
+   "why": "The health sector fell broadly on Tuesday, but there is no specific drug or device news pointing one way for a month."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Oil field activity follows oil, which fell sharply in November but steadied on Monday. No clear direction."
+   "why": "Pipeline and water construction stocks jumped and construction spending rose 1.7% in October, but higher yields cloud the outlook. Leaning up, not clear."
   },
   {
    "sector": "Miscellaneous",
@@ -94,63 +98,58 @@
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Gold eased about 0.4% to near $3,625-3,650 as yields stayed high. No clear month-long driver."
+   "why": "Gold fell about 0.8% to near $3,630 as the dollar and yields rose, and basic materials lagged. No clear month-long driver."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news since the last close."
+   "why": "Higher oil raises input costs for chemical makers, while the ISM factory index stayed strong at 55.4. Mixed."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Industrials were among Monday's leaders, but today's ISM manufacturing report could swing the picture. Wait for the data."
+   "why": "ISM manufacturing held at 55.4 (above the 55.0 forecast) with new orders up to 56.9, and machinery stocks rose, but a Fed hike and 5% yields are a headwind. Leaning up."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Record Black Friday online sales and a firm Cyber Monday forecast help, but online gains may come at the expense of store traffic and rates are rising. Mixed.",
-   "stocks": [
-    "AMZN"
-   ]
+   "why": "Retail stocks fell about 0.8% and Walmart about 2% on Tuesday. Strong jobs data help, but higher fuel prices hurt. Dollar Tree, Macy's and Five Below report this week."
   },
   {
    "sector": "Technology Services",
    "view": "up",
    "chance": "about 55% up, low confidence",
-   "why": "Alphabet rose about 7% on AI search plans, cybersecurity names (Palo Alto about +10%, CrowdStrike +8%) and AI cloud names (CoreWeave about +9%) rebounded after a sharp November selloff.",
+   "why": "AI stocks rose about 4% and the Nasdaq gained 1.3%, though Microsoft fell 2.4%. Software earnings this week (Salesforce, Snowflake) can move the group either way.",
    "stocks": [
     "GOOGL",
-    "PANW",
-    "CRWD",
-    "CRWV"
+    "CRM"
    ]
   },
   {
    "sector": "Transportation",
-   "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Lower oil in November cuts fuel costs, but freight demand news is thin. No clear direction."
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "Oil jumped about 5% on Hormuz tanker attacks, which raises fuel costs for airlines and truckers. Could reverse if shipping calms."
   },
   {
    "sector": "Utilities",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "The Fed is expected to raise rates on Dec 9 with a 10-year yield near 4.95%, which tends to weigh on high-dividend utilities, and money is rotating back into tech."
+   "why": "The 10-year yield rose back above 5% after strong jobs and factory data, and a Fed hike on Dec 9 is about 95% priced, which weighs on high-dividend utilities."
   }
  ],
  "avoid": {},
  "sources": [
-  "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24",
-  "http://www.kitco.com/news/off-the-wire/2026-11-30/wall-street-climbs-alphabet-and-other-ai-stocks-rebound",
-  "https://que.com/wall-street-closes-its-worst-november-since-2008-on-a-high-note-as-ai-stocks-lead-the-rebound/",
-  "https://www.schwab.com/learn/story/stock-market-update-open",
-  "https://optionsoracle.substack.com/p/nvidia-slips-the-rest-of-the-chips",
-  "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
-  "https://political.org/2026/11/30/oil-rises-more-than-1-as-hormuz-shipping-attacks-offset-supply-glut-fears/",
-  "https://wisevoter.com/world/2026/12/01/brent-crude-falls-november-opec-deadlock"
+  "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+  "https://stockmarketwatch.com/digest/2026-12-01",
+  "https://riotimesonline.com/global-economy-briefing-december-2-2026",
+  "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01",
+  "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+  "https://que.com/december-opens-with-a-rebound-ai-stocks-lead-wall-streets-recovery-after-a-bruising-november/",
+  "https://fvbb.com/ns/oil-price-today-december-2-brent-crude-rises/333778",
+  "https://economy.com.pk/brent-oil-price-december-2026-inflation-importers/"
  ]
 }
