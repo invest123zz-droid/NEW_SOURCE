@@ -1,92 +1,81 @@
 {
- "date": "2026-12-02",
- "headline": "Stocks extended the rebound on Tuesday: S&P 500 +0.81% to 7,404, Nasdaq +1.31%, led by chips and AI. Strong ISM (55.4) and job openings (7.7M) pushed the 10-year yield back above 5%, and oil jumped about 5% on Hormuz tanker attacks. Fed hike Dec 9 near certain; jobs report Friday.",
+ "date": "2026-12-03",
+ "headline": "Mixed Wednesday: S&P 500 flat at 7,401, Dow +0.6%, Nasdaq -0.4% as Nvidia fell about 3% on Congress criticism of its CEO. Oil stays high (Brent near $95) on Hormuz tanker threats, 10-year yield near 5.1%, Fed hike expected Dec 9. Salesforce fell over 10% after hours on soft guidance.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. Strong job openings and a near-certain Fed hike on Dec 9 are known and mostly priced in."
+   "why": "No clear sector news. A 10-year yield near 5.1% and an expected Fed hike on Dec 9 are known and mostly priced in."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Communication services led on Tuesday, mostly on big internet names, but telecoms carry debt and the 10-year yield is back near 5%. Mixed."
+   "why": "No fresh telecom news. Alphabet fell about 2.7% on Wednesday and telecoms carry debt while yields sit near 5.1%. Mixed."
   },
   {
    "sector": "Consumer Durables",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. A 10-year yield near 5% and a coming Fed hike keep car and home loan costs high."
+   "chance": "about 45% up, low confidence",
+   "why": "No clear sector news. A 10-year yield above 5% and a coming Fed hike keep car and home loan costs high."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No fresh sector news. Higher yields and money rotating into AI and chips weigh on staples, but that was already in yesterday's view."
+   "why": "No clear sector news. The Dow and small caps rose as money left tech on Wednesday, which helps defensives a little, but high yields weigh."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Job openings rose to about 7.7 million, the most since 2024, which supports spending, but higher oil and rates squeeze households. Mixed."
+   "why": "No clear sector news. Strong job openings support spending, but high oil prices raise travel costs."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Health care distributors fell (Cardinal Health about -5.5%) with the health sector, but there is no clear sector-wide news."
+   "why": "No clear sector news. Kroger reports Thursday; strong factory data is mildly helpful."
   },
   {
    "sector": "Electronic Technology",
-   "view": "up",
-   "chance": "about 60% up, medium confidence",
-   "why": "Chips led again: the chip index rose about 4-5%, AMD about +8% on a reported Waymo deal, Dell about +7.5% on AI server demand, Nvidia +2.7%. Huang testifies in the Senate Thursday, a risk.",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Chips led Monday and Tuesday, but Nvidia fell about 3% Wednesday after Congress criticized its CEO, and reports say the US may take a stake in Nvidia. Momentum is up but headline risk is rising.",
    "stocks": [
-    "NVDA",
-    "AMD",
-    "DELL",
-    "MU"
+    "NVDA"
    ]
   },
   {
    "sector": "Energy Minerals",
    "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "Oil jumped about 5% on Tuesday (Brent near $95, WTI near $86) after Iran said three tankers struck mines in the Strait of Hormuz. Supply is still ample, so the gain can fade.",
-   "stocks": [
-    "XOM",
-    "CVX",
-    "COP"
-   ]
+   "chance": "about 60% up, low confidence",
+   "why": "Iran threatened Middle East oil terminals after tanker attacks near Hormuz, keeping Brent near $95. Supply risk supports oil producers for now, though a calm-down could reverse it fast."
   },
   {
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Banks fell about 0.8% as yields rose, while Robinhood rose about 6.5% on weekend trading plans. A Fed hike helps margins but hurts loan demand. Mixed.",
-   "stocks": [
-    "HOOD"
-   ]
+   "why": "Higher yields help bank lending margins and the Dow rose 0.6%, but a Fed hike and yields above 5% raise credit risk. Canadian banks RY and TD report Thursday."
   },
   {
    "sector": "Health Services",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Health care was the weakest group on Tuesday (about -1.4%), with hospitals and health insurers down about 3%. No single cause was given, so confidence is low."
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "No clear sector news since the last close."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "The health sector fell broadly on Tuesday, but there is no specific drug or device news pointing one way for a month."
+   "why": "No clear sector news since the last close. Veeva reports Thursday."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Pipeline and water construction stocks jumped and construction spending rose 1.7% in October, but higher yields cloud the outlook. Leaning up, not clear."
+   "chance": "about 55% up, low confidence",
+   "why": "Trump urged Congress to approve a $1.5 trillion military budget and factory activity is near four-year highs, mildly positive, but nothing is passed yet."
   },
   {
    "sector": "Miscellaneous",
@@ -98,58 +87,57 @@
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Gold fell about 0.8% to near $3,630 as the dollar and yields rose, and basic materials lagged. No clear month-long driver."
+   "why": "Gold eased from highs and the dollar is near a 21-month high, which weighs on metals; strong factory data helps industrial metals. Mixed."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Higher oil raises input costs for chemical makers, while the ISM factory index stayed strong at 55.4. Mixed."
+   "why": "No clear sector news. Higher oil raises input costs for chemicals while strong factory demand helps. Mixed."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "ISM manufacturing held at 55.4 (above the 55.0 forecast) with new orders up to 56.9, and machinery stocks rose, but a Fed hike and 5% yields are a headwind. Leaning up."
+   "chance": "about 55% up, low confidence",
+   "why": "Manufacturing activity is near four-year highs and a large defense budget is being pushed, but higher rates weigh on capital spending."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Retail stocks fell about 0.8% and Walmart about 2% on Tuesday. Strong jobs data help, but higher fuel prices hurt. Dollar Tree, Macy's and Five Below report this week."
+   "why": "No clear sector news yet. Dollar General, Ulta and Kroger report Thursday, so the picture can change within the day."
   },
   {
    "sector": "Technology Services",
-   "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "AI stocks rose about 4% and the Nasdaq gained 1.3%, though Microsoft fell 2.4%. Software earnings this week (Salesforce, Snowflake) can move the group either way.",
+   "view": "down",
+   "chance": "about 60% down, low confidence",
+   "why": "Salesforce beat on profit but its fourth-quarter growth outlook of 8-10% was below forecasts and shares fell over 10% after hours, renewing fears that AI hurts software seat sales. Yields near 5.1% also pressure high-valuation software.",
    "stocks": [
-    "GOOGL",
-    "CRM"
+    "CRM",
+    "NOW"
    ]
   },
   {
    "sector": "Transportation",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Oil jumped about 5% on Hormuz tanker attacks, which raises fuel costs for airlines and truckers. Could reverse if shipping calms."
+   "why": "Oil near $95 Brent on Hormuz risk raises fuel costs for airlines and truckers, and the risk has not eased."
   },
   {
    "sector": "Utilities",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "The 10-year yield rose back above 5% after strong jobs and factory data, and a Fed hike on Dec 9 is about 95% priced, which weighs on high-dividend utilities."
+   "view": "neutral",
+   "chance": "about 45% up, low confidence",
+   "why": "A 10-year yield near 5.1% and a coming Fed hike make utility dividends less attractive, but AI power demand still supports the group."
   }
  ],
- "avoid": {},
+ "avoid": {
+  "CRM": "Shares fell more than 10% after hours on 2 Dec after fourth-quarter growth guidance of 8-10% came in below forecasts."
+ },
  "sources": [
-  "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-  "https://stockmarketwatch.com/digest/2026-12-01",
-  "https://riotimesonline.com/global-economy-briefing-december-2-2026",
-  "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01",
-  "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
-  "https://que.com/december-opens-with-a-rebound-ai-stocks-lead-wall-streets-recovery-after-a-bruising-november/",
-  "https://fvbb.com/ns/oil-price-today-december-2-brent-crude-rises/333778",
-  "https://economy.com.pk/brent-oil-price-december-2026-inflation-importers/"
+  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html",
+  "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-bounce-while-dollar-025506646.html",
+  "https://www.fool.com/investing/2026/12/03/salesforce-beat-earnings-wall-street-still-isn-t-buying-it/",
+  "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html",
+  "https://squawknews.com/brief/livecast/2026-12-03"
  ]
 }
