@@ -1,63 +1,68 @@
 {
- "date": "2026-12-03",
- "headline": "Mixed Wednesday: S&P 500 flat at 7,401, Dow +0.6%, Nasdaq -0.4% as Nvidia fell about 3% on Congress criticism of its CEO. Oil stays high (Brent near $95) on Hormuz tanker threats, 10-year yield near 5.1%, Fed hike expected Dec 9. Salesforce fell over 10% after hours on soft guidance.",
+ "date": "2026-12-04",
+ "headline": "Mixed Thursday: S&P 500 +0.06% to 7,406, Dow -0.2%, Nasdaq +0.3%. Bitcoin fell about 12% on an NSA encryption warning while cybersecurity stocks jumped. Oil fell about 3%, gold rose, 10-year yield near 5.08%. Jobs report today; Fed hike priced for Dec 9.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. A 10-year yield near 5.1% and an expected Fed hike on Dec 9 are known and mostly priced in."
+   "why": "No clear sector news. A 10-year yield near 5.08% and a Fed hike priced in for Dec 9 are known and mostly in prices."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No fresh telecom news. Alphabet fell about 2.7% on Wednesday and telecoms carry debt while yields sit near 5.1%. Mixed."
+   "why": "No fresh telecom news. Big tech and Amazon backed new encryption guidance on Thursday, but nothing changes telecom demand. High yields weigh on debt-heavy carriers."
   },
   {
    "sector": "Consumer Durables",
    "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "No clear sector news. A 10-year yield above 5% and a coming Fed hike keep car and home loan costs high."
+   "chance": "about 50/50, low confidence",
+   "why": "Reports say Tesla and SpaceX are in merger talks, which moves Tesla on headlines, not on car demand. Yields above 5% keep car and home loans costly.",
+   "stocks": [
+    "TSLA"
+   ]
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. The Dow and small caps rose as money left tech on Wednesday, which helps defensives a little, but high yields weigh."
+   "why": "No clear sector news since the last close. Friday's jobs report and the Dec 9 Fed decision will matter more."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. Strong job openings support spending, but high oil prices raise travel costs."
+   "why": "Oil fell about 3% Thursday, a small help for travel costs, but yields above 5% and an expected Fed hike weigh on spending. Mixed."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. Kroger reports Thursday; strong factory data is mildly helpful."
+   "why": "No clear sector news since the last close."
   },
   {
    "sector": "Electronic Technology",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Chips led Monday and Tuesday, but Nvidia fell about 3% Wednesday after Congress criticized its CEO, and reports say the US may take a stake in Nvidia. Momentum is up but headline risk is rising.",
+   "chance": "about 55% up, low confidence",
+   "why": "Chip stocks rose Thursday (AMD about +6%, Micron and Intel higher), but Nvidia's CEO faced the Senate over chips smuggled to China, which keeps export-rule headline risk alive. Mixed.",
    "stocks": [
+    "AMD",
+    "MU",
     "NVDA"
    ]
   },
   {
    "sector": "Energy Minerals",
-   "view": "up",
-   "chance": "about 60% up, low confidence",
-   "why": "Iran threatened Middle East oil terminals after tanker attacks near Hormuz, keeping Brent near $95. Supply risk supports oil producers for now, though a calm-down could reverse it fast."
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "US crude fell about 3% to near $84 and Brent near $90 on Thursday even with new Hormuz attacks reported. Supply risk is still there but prices are losing momentum. Mixed."
   },
   {
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "Higher yields help bank lending margins and the Dow rose 0.6%, but a Fed hike and yields above 5% raise credit risk. Canadian banks RY and TD report Thursday."
+   "why": "Bitcoin fell about 11-12% to near $52,000 after an NSA warning on encryption, hitting crypto firms hard. Banks have no fresh news; a Dec 9 hike is priced in. Mixed."
   },
   {
    "sector": "Health Services",
@@ -69,13 +74,13 @@
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news since the last close. Veeva reports Thursday."
+   "why": "No clear sector news confirmed by two sources since the last close."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
-   "chance": "about 55% up, low confidence",
-   "why": "Trump urged Congress to approve a $1.5 trillion military budget and factory activity is near four-year highs, mildly positive, but nothing is passed yet."
+   "chance": "about 50/50, low confidence",
+   "why": "No fresh sector news. Defense budget talk from earlier in the week is not passed yet."
   },
   {
    "sector": "Miscellaneous",
@@ -85,59 +90,64 @@
   },
   {
    "sector": "Non-Energy Minerals",
-   "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Gold eased from highs and the dollar is near a 21-month high, which weighs on metals; strong factory data helps industrial metals. Mixed."
+   "view": "up",
+   "chance": "about 55% up, low confidence",
+   "why": "Gold jumped about 2.4-2.8% Thursday to near $3,770 as bitcoin crashed, which helps gold miners. A strong dollar or a hawkish Fed on Dec 9 could reverse it.",
+   "stocks": [
+    "NEM"
+   ]
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. Higher oil raises input costs for chemicals while strong factory demand helps. Mixed."
+   "why": "No clear sector news. Lower oil Thursday eases chemical input costs a little. Mixed."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
-   "chance": "about 55% up, low confidence",
-   "why": "Manufacturing activity is near four-year highs and a large defense budget is being pushed, but higher rates weigh on capital spending."
+   "chance": "about 50/50, low confidence",
+   "why": "No fresh sector news. Higher rates weigh on capital spending."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50/50, low confidence",
-   "why": "No clear sector news yet. Dollar General, Ulta and Kroger report Thursday, so the picture can change within the day."
+   "why": "No clear sector news confirmed by two sources. Friday's jobs report will shape the spending picture."
   },
   {
    "sector": "Technology Services",
-   "view": "down",
-   "chance": "about 60% down, low confidence",
-   "why": "Salesforce beat on profit but its fourth-quarter growth outlook of 8-10% was below forecasts and shares fell over 10% after hours, renewing fears that AI hurts software seat sales. Yields near 5.1% also pressure high-valuation software.",
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Split: cybersecurity jumped (Palo Alto, CrowdStrike, Cloudflare, Zscaler) after the NSA encryption warning, while Salesforce fell on a weak outlook and software stays under AI pressure.",
    "stocks": [
-    "CRM",
-    "NOW"
+    "PANW",
+    "CRWD",
+    "NET",
+    "ZS"
    ]
   },
   {
    "sector": "Transportation",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Oil near $95 Brent on Hormuz risk raises fuel costs for airlines and truckers, and the risk has not eased."
+   "view": "neutral",
+   "chance": "about 50/50, low confidence",
+   "why": "Oil fell about 3% Thursday, easing fuel costs a little, but Hormuz risk is not over, so it is too early to call a turn."
   },
   {
    "sector": "Utilities",
    "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "A 10-year yield near 5.1% and a coming Fed hike make utility dividends less attractive, but AI power demand still supports the group."
+   "chance": "about 50/50, low confidence",
+   "why": "A 10-year yield near 5.08% and a likely Fed hike make dividends less attractive, while AI power demand still supports the group. Mixed."
   }
  ],
  "avoid": {
-  "CRM": "Shares fell more than 10% after hours on 2 Dec after fourth-quarter growth guidance of 8-10% came in below forecasts."
+  "CRM": "Fourth-quarter revenue outlook came in below estimates and shares fell sharply on 3 Dec.",
+  "MSTR": "Bitcoin fell about 12% after an NSA encryption warning and Strategy dropped about 15-17%; the encryption worry may take time to settle.",
+  "COIN": "Fell about 8-10% on 3 Dec as the NSA encryption warning hit bitcoin and crypto firms."
  },
  "sources": [
-  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html",
-  "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-bounce-while-dollar-025506646.html",
-  "https://www.fool.com/investing/2026/12/03/salesforce-beat-earnings-wall-street-still-isn-t-buying-it/",
-  "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html",
-  "https://squawknews.com/brief/livecast/2026-12-03"
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+  "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
  ]
 }
