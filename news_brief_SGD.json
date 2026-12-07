@@ -1,18 +1,18 @@
 {
- "date": "2026-12-07",
- "headline": "STI slipped 0.13% on Friday to 5,008.41. Overnight the S&P 500 fell 1.5% and Nasdaq 2.4% as Nvidia dropped about 8% on AI and China-chip worries; US jobs fell by 6,000, the 10-year eased to 5.01% and a Fed hike is still expected 9 Dec. Brent about $91-92, Kospi -5%.",
+ "date": "2026-12-08",
+ "headline": "STI fell about 1.3% on Monday to about 4,942, back below 5,000, as banks and an AI-chip sell-off weighed. Overnight the S&P 500 fell about 1% and Nasdaq 1.5% as chip stocks and Tesla slid; a US Fed hike is widely expected on 9 Dec, the 10-year is near 5% and Brent near $92.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "StarHub rose 4.5% after agreeing to sell its remaining 38.9% Ensign InfoSecurity stake to a Temasek unit for S$330m cash; Singtel ended a four-day losing run. Helpful for StarHub, but no clear sector direction.",
+   "why": "StarHub rose about 1.7% on Monday as a defensive telecom name while the market fell; helpful for single names but no clear sector direction.",
    "stocks": [
     "CC3",
     "Z74"
@@ -22,138 +22,137 @@
    "sector": "Consumer Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Wilmar and Thai Beverage were unchanged on Friday and there is no clear sector news, so no month-long direction.",
+   "why": "Olam rose on Monday without a confirmed reason; no clear sector news, so no month-long direction.",
    "stocks": [
-    "F34",
-    "Y92"
+    "VC2",
+    "F34"
    ]
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Genting Singapore fell about 1.9% on Friday without specific news; no clear month-long direction.",
-   "stocks": [
-    "G13"
-   ]
+   "why": "Singapore retail sales rose 1.5% year on year in October, a mild positive, but rate-hike worries weigh on spending names; no clear direction."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Electronic Technology",
    "view": "down",
-   "chance": "about 60% down, low confidence",
-   "why": "Nvidia fell about 8% and AMD/Broadcom about 8% on Friday on AI-profit doubts and chips reaching China, and Korea's Kospi dropped 5%; SGX chip suppliers may struggle over the coming weeks.",
+   "chance": "about 40% up, low confidence",
+   "why": "A regional AI-chip sell-off continued: Taiwan fell about 4% on Monday and US chip stocks such as Nvidia and Micron dropped again overnight. Singapore chip-equipment names are likely to stay under pressure.",
    "stocks": [
     "AWX",
     "558",
-    "V03"
+    "V03",
+    "E28"
    ]
   },
   {
    "sector": "Energy Minerals",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Brent fell for another day to about $91-92 as US crude stocks rose a fourth week and Middle East exports recover; Gulf shipping attacks could reverse this.",
+   "view": "neutral",
+   "chance": "about 50% up, low confidence",
+   "why": "Brent stayed near $92 a barrel on Middle East supply worries; that supports producers but hurts fuel users, and China Aviation Oil fell 5% on Monday, so no clear direction.",
    "stocks": [
-    "RE4"
+    "G92"
    ]
   },
   {
    "sector": "Finance",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Banks barely moved on Friday while REITs gave back Thursday's gains. Weak US jobs pulled the 10-year to 5.01%, which helps REITs, but a Fed hike is still expected on 9 Dec, so the month-long direction is unclear.",
+   "view": "down",
+   "chance": "about 40% up, low confidence",
+   "why": "Banks led the STI below 5,000 on Monday (OCBC about -2.9%, UOB -1.8%, DBS -1.4%) after a 10% fall in November on higher deposit costs; an expected US Fed hike with the 10-year near 5% also weighs on REITs.",
    "stocks": [
     "D05",
     "O39",
     "U11",
-    "C38U",
-    "9CI"
+    "S68"
    ]
   },
   {
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "China Medical System fell about 9% on Monday with no confirmed reason; no clear sector news, so no month-long direction.",
+   "stocks": [
+    "8A8"
+   ]
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Sembcorp's Vietnam joint venture broke ground on a US$480m hyperscale data centre and the stock rose 3.1%; Keppel fell 1.3%. Mixed news, no clear sector direction.",
-   "stocks": [
-    "U96",
-    "BN4"
-   ]
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Miscellaneous",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Friday's close; markets wait for the expected US Fed hike on 9 Dec, so no clear month-long direction."
+   "why": "Palm-oil names fell sharply on Monday (Golden Agri about -7.7%, Bumitama and First Resources -3% to -4%) but no news explained it, so no clear month-long direction.",
+   "stocks": [
+    "E5H",
+    "P8Z",
+    "EB5",
+    "F34"
+   ]
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Seatrium fell 3.1% on Friday after a two-day rebound, with no new announcement; no clear month-long direction.",
-   "stocks": [
-    "5E2",
-    "S63"
-   ]
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "DFI Retail rose about 1.1% on Friday; US consumers' one-year inflation expectations eased to 3.5%, but there is no clear Singapore sector news.",
-   "stocks": [
-    "D01"
-   ]
+   "why": "Singapore retail sales rose 1.5% year on year in October, a small positive, but not enough to set a month-long direction."
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "The US AI sell-off (Nvidia, CoreWeave) could weigh on data-centre and tech names, but there is no clear Singapore sector news, so no month-long direction."
+   "why": "AvePoint rose about 2.5% on Monday against the market, but worries about AI spending keep tech sentiment weak; no clear sector direction.",
+   "stocks": [
+    "AVP"
+   ]
   },
   {
    "sector": "Transportation",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "SATS fell about 1.4% on Friday and cheaper oil slightly helps airlines' fuel costs, but there is no clear sector news.",
+   "why": "ComfortDelGro and Hutchison Port Trust rose on Monday without a confirmed reason, while Brent near $92 keeps fuel costs high for airlines; no clear direction.",
    "stocks": [
-    "S58",
+    "C52",
+    "NS8U",
     "C6L"
    ]
   },
@@ -161,18 +160,16 @@
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Sembcorp rose 3.1% on its Vietnam data-centre groundbreaking, but there is no clear sector-wide news for a month-long direction.",
-   "stocks": [
-    "U96"
-   ]
+   "why": "No clear Singapore news for this sector since Monday's close; markets wait for the expected US Fed hike on 9 Dec and US CPI on Thursday, so no clear month-long direction."
   }
  ],
  "avoid": {},
  "sources": [
-  "https://longbridge.com/news/307732019",
-  "https://longbridge.com/news/307738538",
-  "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
-  "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/",
-  "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+  "https://sg.finance.yahoo.com/news/singapore-shares-decline-ai-sector-093814709.html",
+  "https://thelibraryestate.com/singapore-markets-closing-report-bank-losses-and-regional-technology-caution-weighed-on-shares-dec-7-2026/",
+  "https://longbridge.com/en/news/307921207",
+  "https://www.kitco.com/news/off-the-wire/2026-12-07/stocks-fall-nvidia-earnings-fed-meeting",
+  "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
+  "https://sg.finance.yahoo.com/news/stocks-drop-traders-struggle-recover-031250312.html"
  ]
 }
