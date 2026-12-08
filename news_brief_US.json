@@ -1,52 +1,56 @@
 {
- "date": "2026-12-07",
- "headline": "Friday: S&P 500 -1.5% to 7,297, Nasdaq -2.4%, Dow -0.8% as chips sank (Nvidia -7.8%) and November payrolls fell 6,000. 10-year yield eased to about 5.0%, oil fell, gold rose. This week: Fed decision Wed Dec 9 (quarter-point hike priced), Broadcom results Wed, CPI Thu.",
+ "date": "2026-12-08",
+ "headline": "Monday: S&P 500 -1.0% to 7,223 (lowest close since Nov 25), Nasdaq -1.5%, Dow -0.7% as Nvidia fell ~6% on its delayed filing and Tesla -10% after SpaceX merger talks ended. 10-year ~5.0%, WTI ~$81. Futures slightly up. Fed decision Wed (25bp hike ~95% priced), CPI Thu.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. A weak jobs report and a Fed hike priced for Dec 9 pull in opposite directions."
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news. A Fed hike Wednesday is almost fully priced; Thursday's CPI decides the next move.",
+   "stocks": []
   },
   {
    "sector": "Communications",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No fresh telecom news. Yields near 5% still weigh on debt-heavy carriers; the Fed decision on Dec 9 matters more."
+   "chance": "about 50% up, low confidence",
+   "why": "Communication services was the only S&P sector up Monday (+1.7%), but that was Meta and internet names, not phone carriers. Yields near 5% still weigh on debt-heavy carriers.",
+   "stocks": []
   },
   {
    "sector": "Consumer Durables",
-   "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Homebuilders rallied Friday as the 10-year yield fell to about 5.0% after weak jobs data, but a Fed hike this week could undo that.",
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "Tesla fell 10% to its lowest close since Nov 20 after merger talks with SpaceX ended over valuation; consumer discretionary fell 2.1%. A Fed hike Wednesday is a further drag on big-ticket buying.",
    "stocks": [
-    "LEN",
-    "PHM"
+    "TSLA"
    ]
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
-   "chance": "about 55% up, low confidence",
-   "why": "Staples rose about 1% Friday as money moved to defensive shares during the chip selloff. One day of rotation is not a trend yet."
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news. Defensive staples may keep getting money while tech is sold, but there is no specific news.",
+   "stocks": []
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Lower oil helps travel and restaurants, but November payrolls fell 6,000, a warning for spending."
+   "chance": "about 50% up, low confidence",
+   "why": "Lower oil helps travel and restaurants, but higher rates and last week's weak jobs report weigh on spending. No specific news.",
+   "stocks": []
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news since the last close."
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news since the last close.",
+   "stocks": []
   },
   {
    "sector": "Electronic Technology",
    "view": "down",
-   "chance": "about 60% down, low confidence",
-   "why": "Chips fell about 6% Friday: Nvidia -7.8% and delayed its quarterly filing over a board probe of its CEO and control weaknesses; OpenAI reportedly missed revenue targets. Broadcom reports Wed and could swing it.",
+   "chance": "about 60% down, medium confidence",
+   "why": "Chips led the selloff again: Nvidia -5.7% (down 13% in two days) after delaying its quarterly filing over control weaknesses and CEO scrutiny; chip ETFs fell about 4%. Nvidia's filing and Broadcom results both land Wednesday.",
    "stocks": [
     "NVDA",
     "AVGO",
@@ -57,110 +61,108 @@
    "sector": "Energy Minerals",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Oil fell about $5 on the week (Brent near $90) on rising US inventories and weaker China demand. Iran threats to Gulf energy sites keep a sudden spike possible.",
-   "stocks": [
-    "XOM",
-    "CVX"
-   ]
+   "why": "Oil fell a third straight day (Brent about $89.9, WTI about $81.6) as Middle East exports recovered toward prewar levels and inventories rose. Tanker attacks near Fujairah keep a sudden spike possible.",
+   "stocks": []
   },
   {
    "sector": "Finance",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "A Fed hike is mostly priced in. The weak jobs report raises recession worry for lenders, while high rates still support interest income."
+   "chance": "about 50% up, low confidence",
+   "why": "Coinbase rose 7.9% as bitcoin bounced, but a Fed hike Wednesday and weak jobs data give lenders mixed signals.",
+   "stocks": []
   },
   {
    "sector": "Health Services",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Health care led Friday's market (about +1.6%) as a safe place during the tech selloff; no specific sector news."
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news since the last close.",
+   "stocks": []
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
-   "chance": "about 55% up, low confidence",
-   "why": "Health care was Friday's best sector. Eli Lilly holds its Innovation Day on Dec 7, which can move drug stocks either way.",
-   "stocks": [
-    "LLY"
-   ]
+   "chance": "about 50% up, low confidence",
+   "why": "Eli Lilly held its Innovation Day Monday and its shares rose only 0.3%. No broad sector news.",
+   "stocks": []
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. Lower oil and rates help costs, weak hiring hurts demand."
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news. Lower oil eases costs, higher rates and slower hiring hurt project demand.",
+   "stocks": []
   },
   {
    "sector": "Miscellaneous",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news since the last close."
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news since the last close.",
+   "stocks": []
   },
   {
    "sector": "Non-Energy Minerals",
-   "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "Gold rose about 1.2% Friday as the jobs report disappointed, yields fell and the dollar eased. A hawkish Fed on Dec 9 is the main risk.",
-   "stocks": [
-    "NEM"
-   ]
+   "view": "neutral",
+   "chance": "about 50% up, low confidence",
+   "why": "Gold rose about 0.5% but copper fell 1.4% and materials shares fell 1.6%. A hawkish Fed Wednesday is the main risk for gold.",
+   "stocks": []
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. Lower oil eases input costs, weak China demand is a drag."
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news. Cheaper oil eases input costs.",
+   "stocks": []
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "No clear sector news. Weak payrolls and a likely Fed hike weigh on orders; lower oil helps costs."
+   "chance": "about 45% up, low confidence",
+   "why": "Industrials were Monday's worst sector (-2.2%), with AI power and data-center equipment names sold, but there was no sector-wide news beyond the tech selloff.",
+   "stocks": []
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "Ulta rose 6.5% after beating and raising its outlook, but jobs fell in November. Costco reports this week.",
-   "stocks": [
-    "ULTA",
-    "COST"
-   ]
+   "chance": "about 50% up, low confidence",
+   "why": "Lululemon reports Tuesday and Costco Thursday after the close. Shopify rose about 7% on holiday shopping hopes, but rates stay high.",
+   "stocks": []
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
-   "chance": "about 55% down, low confidence",
-   "why": "AI shares were sold on a report that OpenAI missed internal revenue targets; CoreWeave fell 12%. Adobe reports this week. Software outside AI had no clear news.",
+   "chance": "about 50% up, low confidence",
+   "why": "Mixed: Meta +4% and Microsoft +1.9%, but AI names fell (Anthropic -8.2% after its CEO called for a global AI slowdown; CoreWeave -5.7% on a share offering). Adobe reports Wednesday.",
    "stocks": [
-    "ADBE",
-    "CRWV"
+    "META",
+    "MSFT",
+    "ADBE"
    ]
   },
   {
    "sector": "Transportation",
    "view": "neutral",
-   "chance": "about 55% up, low confidence",
-   "why": "Lower oil cuts fuel costs for airlines and truckers, but a weak jobs report points to slower freight demand."
+   "chance": "about 50% up, low confidence",
+   "why": "Lower oil cuts fuel costs, but weaker hiring points to slower freight. No specific news.",
+   "stocks": []
   },
   {
    "sector": "Utilities",
    "view": "neutral",
-   "chance": "about 50/50, low confidence",
-   "why": "The 10-year yield fell to about 5.0% Friday, which helps, but a Fed hike this week keeps rates high."
+   "chance": "about 50% up, low confidence",
+   "why": "The 10-year yield held near 5.0%; a Fed hike Wednesday keeps rates high. AI power names were sold Monday.",
+   "stocks": []
   }
  ],
  "avoid": {
-  "NVDA": "Delayed its quarterly filing on 4 Dec, reported material weaknesses in financial controls and is under a board probe of its CEO and export rules; filing due by Dec 9."
+  "NVDA": "Delayed its quarterly filing, reported material weaknesses in internal controls and faces congressional scrutiny of its CEO and China export controls; the filing is now due Wednesday, Dec 9."
  },
  "sources": [
-  "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/",
-  "https://stockmarketwatch.com/digest/2026-12-04",
-  "https://journalarta.com/en/2026/12/04/sp-500-rebound-looks-fragile-below-7358-82-after-payrolls-miss/",
-  "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
-  "https://tradingeconomics.com/articles/12042026175734.htm",
-  "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/",
-  "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
-  "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html"
+  "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
+  "https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
+  "https://www.rigzone.com/news/wire/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article/",
+  "https://uk.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5023501",
+  "https://gazewire.com/economy/capital-markets/nasdaq-futures-flat-after-tech-selloff-fed-rate-decision-looms",
+  "https://marketsunrise.com/stock-market-week-ahead/"
  ]
 }
