@@ -1,18 +1,18 @@
 {
- "date": "2026-12-10",
- "headline": "STI fell 0.7% to 4,906 on Wednesday as the three banks slid again and AEM plunged 13.9%. Overnight the Fed hiked a quarter point to 4.00-4.25% and signalled two more hikes in 2027; Wall Street ended flat after swinging, the US 10-year eased to about 4.96%, Brent near $90.",
+ "date": "2026-12-11",
+ "headline": "STI ended flat at about 4,909 on Thursday; banks steadied and SIA jumped 6.5% on a JPMorgan upgrade. Overnight the S&P 500 sank 2.9% and the Nasdaq 3% as 3.7% US inflation and more Fed hikes ahead hit stocks; Brent near $90. Expect a weak start today.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's 2.9% fall on sticky 3.7% inflation and more Fed hikes ahead is a broad headwind but gives no clear month-long direction for this sector."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No new telecom news since Wednesday's close; Singtel and StarHub stay defensive picks while rates rise, but higher yields also weigh on dividend names, so no clear direction.",
+   "why": "No new telecom news since Thursday's close; Singtel and StarHub are defensive in a sell-off, but rising rate expectations weigh on dividend stocks, so no clear direction.",
    "stocks": [
     "Z74",
     "CC3"
@@ -22,13 +22,13 @@
    "sector": "Consumer Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's 2.9% fall on sticky 3.7% inflation and more Fed hikes ahead is a broad headwind but gives no clear month-long direction for this sector."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Olam rose about 2.6% on Wednesday with no reported reason; no clear sector news, so no month-long direction.",
+   "why": "Olam rose about 3% on Thursday with no reported reason; no clear sector news, so no month-long direction.",
    "stocks": [
     "VC2",
     "Q01"
@@ -37,8 +37,8 @@
   {
    "sector": "Consumer Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Genting Singapore was the top STI gainer (+2%) with no reported reason, while US consumer discretionary was the weakest S&P sector after the Fed hike; no clear direction.",
+   "chance": "about 45% up, low confidence",
+   "why": "No Singapore news; US housing and consumer names fell on Thursday after 3.7% inflation and talk of more Fed hikes, a mild headwind for spending-linked stocks.",
    "stocks": [
     "G13"
    ]
@@ -47,16 +47,17 @@
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's 2.9% fall on sticky 3.7% inflation and more Fed hikes ahead is a broad headwind but gives no clear month-long direction for this sector."
   },
   {
    "sector": "Electronic Technology",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "AEM fell 13.9% on Wednesday after a Jefferies downgrade (Advantest competition, a US trade-secret lawsuit), but Micron jumped about 11% and Nvidia rose overnight; mixed signals, no clear sector trend.",
+   "view": "down",
+   "chance": "about 40% up, low confidence",
+   "why": "The Nasdaq fell 3% on Thursday and Nvidia about 5% amid AI-spending and China chip worries, though Broadcom beat; after AEM's downgrade this week, Singapore tech suppliers face a weak backdrop.",
    "stocks": [
     "558",
     "V03",
+    "AWX",
     "E28"
    ]
   },
@@ -64,7 +65,7 @@
    "sector": "Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Brent held near $90 and WTI near $83 on Wednesday with a bigger-than-expected US crude stock build; no clear month-long direction.",
+   "why": "Brent settled about $90 on Thursday, up 0.5%, and US energy stocks were the weakest sector; no clear month-long direction.",
    "stocks": [
     "G92"
    ]
@@ -73,26 +74,26 @@
    "sector": "Finance",
    "view": "down",
    "chance": "about 40% up, low confidence",
-   "why": "DBS, OCBC and UOB fell for a third day on Wednesday (about -0.5% to -1.1%), leading the STI down 0.7%. The Fed hiked to 4.00-4.25% and signalled two more hikes in 2027, a headwind for S-REITs.",
+   "why": "DBS, OCBC and UOB ended flat on Thursday after a three-day slide; overnight US banks neared bear-market levels as the Fed signalled more hikes, a headwind for banks and S-REITs (FLCT fell 3.8%).",
    "stocks": [
     "D05",
     "O39",
     "U11",
     "S68",
-    "ME8U"
+    "BUOU"
    ]
   },
   {
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's 2.9% fall on sticky 3.7% inflation and more Fed hikes ahead is a broad headwind but gives no clear month-long direction for this sector."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Riverstone fell about 3% on Wednesday with no reported reason; no clear sector news, so no month-long direction.",
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's 2.9% fall on sticky 3.7% inflation and more Fed hikes ahead is a broad headwind but gives no clear month-long direction for this sector.",
    "stocks": [
     "AP4"
    ]
@@ -101,25 +102,25 @@
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's 2.9% fall on sticky 3.7% inflation and more Fed hikes ahead is a broad headwind but gives no clear month-long direction for this sector."
   },
   {
    "sector": "Miscellaneous",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's 2.9% fall on sticky 3.7% inflation and more Fed hikes ahead is a broad headwind but gives no clear month-long direction for this sector."
   },
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Gold jumped about 2% to near $3,840 late on Wednesday after the Fed decision, but there is no Singapore-specific news for this sector, so no clear direction."
+   "why": "Gold fell about 2% to near $3,716 on Thursday after jumping on Wednesday; no Singapore-specific news for this sector, so no clear direction."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "First Resources rebounded about 5% on Wednesday after rejecting reports that a subsidiary was linked to deforestation, while Golden Agri fell about 4%; company news, not a sector signal.",
+   "why": "Golden Agri rose about 4% and First Resources fell about 5% on Thursday with no reported reasons; company moves, not a sector signal.",
    "stocks": [
     "EB5",
     "E5H",
@@ -130,7 +131,7 @@
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Seatrium was the worst STI stock on Wednesday (-2.3%), giving back part of Tuesday's bounce with no reported reason; no clear month-long trend for shipbuilders.",
+   "why": "Caterpillar fell about 8% overnight on AI build-out doubts, but there is no Singapore news for shipbuilders or machine makers since Thursday's close; no clear direction.",
    "stocks": [
     "5E2",
     "BS6"
@@ -140,13 +141,16 @@
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "DFI Retail fell about 3% on Thursday with no reported reason; no clear sector news, so no month-long direction.",
+   "stocks": [
+    "D01"
+   ]
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "AvePoint rose about 4% on Wednesday with no reported reason, while US software names Salesforce and Adobe fell about 5% overnight; no clear sector direction.",
+   "chance": "about 45% up, low confidence",
+   "why": "No Singapore news; US software and AI-linked stocks fell with the Nasdaq's 3% drop on Thursday, a mild headwind for local tech names.",
    "stocks": [
     "AVP"
    ]
@@ -154,8 +158,8 @@
   {
    "sector": "Transportation",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No new Singapore transport news since Wednesday's close; oil near $90 keeps fuel costs high for airlines, so no clear direction.",
+   "chance": "about 55% up, low confidence",
+   "why": "Singapore Airlines jumped 6.5% on Thursday after a JPMorgan upgrade to overweight, bouncing from a seven-month low; oil near $90 still keeps fuel costs high, so only a slight lean.",
    "stocks": [
     "C6L",
     "C52",
@@ -166,18 +170,22 @@
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the US Fed hiked as expected and signalled two more hikes in 2027, which is a mild headwind for most stocks but gives no clear month-long direction."
+   "why": "Utilities were the best US sector in Thursday's sell-off as investors turned defensive; no Singapore news, so no clear month-long direction.",
+   "stocks": [
+    "S51"
+   ]
   }
  ],
  "avoid": {
   "AWX": "Fell 13.9% on 9 Dec after Jefferies cut it to hold (target $6.40 from $13.20) on Advantest competition and an open US trade-secret lawsuit by Cohu; earnings estimates being cut."
  },
  "sources": [
-  "https://longbridge.com/en/news/308193110",
-  "https://www.redhot.sg/stock-on-the-move-aem-falls-nearly-14-after-jefferies-downgrade-over-market-share-threat-748563.html",
-  "https://thelibraryestate.com/singapore-markets-mid-afternoon-update-straits-times-index-retreats-as-regional-caution-weighs-on-banks-dec-9-2026/",
-  "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
-  "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/",
-  "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+  "https://longbridge.com/en/news/308336689",
+  "https://businessupturn.com/asia/southeast-asia/singapore/singapore-stocks-edge-up-at-close-as-sti-finishes-near-4-912/",
+  "https://thelibraryestate.com/singapore-markets-closing-report-flat-close-after-banks-noon-recovery-faded-dec-10-2026/",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+  "https://www.cmg-plus.com/2026/12/10/19866/",
+  "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-10-2026-XGO4D5DCWLKS473K4BN6PA7RZA/",
+  "https://www.redhot.sg/stock-on-the-move-aem-falls-nearly-14-after-jefferies-downgrade-over-market-share-threat-748563.html"
  ]
 }
