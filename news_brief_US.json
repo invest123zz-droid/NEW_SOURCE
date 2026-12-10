@@ -1,19 +1,19 @@
 {
- "date": "2026-12-09",
- "headline": "Tuesday: S&P 500 +0.5% to 7,257, Nasdaq +0.8%, Dow +0.6% as IBM, Cisco and Microsoft led a tech rebound; chips fell late and Nvidia dropped a 5th day. Futures slipped overnight (Nasdaq-100 about -1%). 10-year near 5.0%, WTI near $82. Fed hike expected today 2pm ET (~95% priced); CPI Thursday.",
+ "date": "2026-12-10",
+ "headline": "Fed hiked 25bp to 4.00-4.25% (12-0) and signalled two more hikes in 2027; indexes ended flat Wednesday, chips strong (Micron +11%). Futures fall overnight (Nasdaq-100 about -0.7 to -1.2%) on AI funding worries; Adobe weak, Broadcom strong. November CPI today 8:30 ET.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. Today's Fed hike is almost fully priced; Thursday's CPI (about 3.7% expected) decides the next move.",
+   "why": "No clear sector news. The Fed hiked to 4.00-4.25% and signalled two more hikes in 2027; today's November CPI decides the next move.",
    "stocks": []
   },
   {
    "sector": "Communications",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "AT&T fell about 4% Tuesday on weak wireless subscriber additions, and 10-year yields near 5% plus a Fed hike weigh on debt-heavy carriers.",
+   "why": "Communication services lagged on Wednesday, and a Fed that plans two more hikes in 2027 keeps pressure on debt-heavy carriers.",
    "stocks": [
     "T",
     "VZ",
@@ -24,7 +24,7 @@
    "sector": "Consumer Durables",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Toll Brothers fell 7-10% after forecasting fewer 2027 home deliveries, and Tesla kept falling after SpaceX merger talks ended. A Fed hike today hurts big-ticket buying.",
+   "why": "The Fed raised rates and pencilled in two more hikes for 2027, bad for big-ticket and financed buying such as homes and cars.",
    "stocks": [
     "TSLA",
     "TOL"
@@ -34,14 +34,14 @@
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. Inflation near 3.7% squeezes costs but staples may draw money while tech is volatile.",
+   "why": "No clear sector news. Inflation near 3.7% squeezes costs, but staples may draw money if tech stays shaky.",
    "stocks": []
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. Higher rates and sticky inflation are a mild drag on consumer spending.",
+   "why": "No clear sector news. Higher rates for longer are a mild drag on spending.",
    "stocks": []
   },
   {
@@ -53,29 +53,31 @@
   },
   {
    "sector": "Electronic Technology",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Chip stocks reversed lower late Tuesday (SOX -0.65%) and Nvidia fell a 5th day; its delayed quarterly filing is due today and its CEO faces a House hearing Dec 10. Cisco +6% is a bright spot; Broadcom reports tonight.",
+   "view": "neutral",
+   "chance": "about 50% up, low confidence",
+   "why": "Pulled both ways: Broadcom's AI chip sales jumped 245% and Micron rose 11% on Wednesday, but chip futures fell overnight after Nscale halted a $45B data center build and Nvidia's filing disclosed probes.",
    "stocks": [
-    "NVDA",
     "AVGO",
-    "CSCO",
-    "MU"
+    "MU",
+    "NVDA",
+    "AMD"
    ]
   },
   {
    "sector": "Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Oil rose about 1% Tuesday (WTI near $82) after a tanker hit a mine near Hormuz, then slipped overnight as US crude and gasoline stocks rose. Signals point both ways.",
+   "why": "Oil was little changed overnight (WTI near $82, Brent near $90); no fresh supply news points one way.",
    "stocks": []
   },
   {
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "A 25bp Fed hike to 4.00-4.25% is about 95% priced; the rate path from Chair Warsh and the dot plot matter more than the move itself.",
-   "stocks": []
+   "why": "The 25bp hike was expected; JPMorgan rose after giving 2027 spending above forecasts. Higher rates help lending margins but a hawkish path raises credit risk.",
+   "stocks": [
+    "JPM"
+   ]
   },
   {
    "sector": "Health Services",
@@ -88,7 +90,7 @@
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Some biotech names were weak (Cogent -31% after an FDA safety requirement), but there is no sector-wide news.",
+   "why": "Big biotech moves were company-specific (MBX +64% on obesity data, Dianthus +21% on trial results); no sector-wide news.",
    "stocks": []
   },
   {
@@ -109,67 +111,73 @@
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Materials fell about 1% Tuesday and gold slipped 0.5%; one day is not a trend, and the Fed path and China support pledges pull both ways.",
+   "why": "Basic materials lagged Wednesday while gold rose then eased from a three-week high near $3,860; no clear month-long direction.",
    "stocks": []
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Materials fell about 1% Tuesday, but there is no specific sector news.",
+   "why": "No clear sector news.",
    "stocks": []
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. AGCO fell about 3% after disclosing unauthorized access to its systems, a company issue.",
-   "stocks": []
+   "why": "Industrials led Wednesday's gains and AeroVironment jumped 34% after raising fiscal 2027 guidance, but one day and one company are not a trend.",
+   "stocks": [
+    "AVAV"
+   ]
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Lululemon fell 7% after results, but that is company-specific; inflation near 3.7% and a rate hike are a mild drag on shoppers.",
-   "stocks": []
+   "why": "Mixed company news: Chewy +28% after raising its outlook, Petco -24% after cutting it, Lululemon weak. Costco reports tonight.",
+   "stocks": [
+    "CHWY",
+    "COST"
+   ]
   },
   {
    "sector": "Technology Services",
-   "view": "neutral",
-   "chance": "about 55% up, low confidence",
-   "why": "IBM +7% and Microsoft +4% led Tuesday's tech rebound, but futures slipped overnight and doubts about AI profits remain. Adobe reports tonight.",
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "Microsoft fell about 4% after the EU named Azure a gatekeeper, Adobe fell about 5-6% on weak 2027 guidance, and AI cloud firms (CoreWeave, Nebius) fell on funding worries.",
    "stocks": [
     "MSFT",
-    "IBM",
-    "ADBE"
+    "ADBE",
+    "CRWV",
+    "NBIS"
    ]
   },
   {
    "sector": "Transportation",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news; oil near $82 is steady.",
+   "why": "No clear sector news; oil is steady near $82.",
    "stocks": []
   },
   {
    "sector": "Utilities",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Utilities fell about 1% Tuesday with yields near 5% and a Fed hike expected today; high rates make these bond-like stocks less attractive.",
+   "why": "The Fed signalled two more hikes in 2027 with the 10-year yield near 5%, which makes bond-like utility stocks less attractive.",
    "stocks": []
   }
  ],
  "avoid": {
-  "NVDA": "Delayed quarterly filing due today (Dec 9) amid a board investigation and export-control questions; CEO faces a House Intelligence hearing Dec 10; down five straight days.",
-  "TOL": "Toll Brothers forecast fewer fiscal 2027 deliveries than expected, a guidance cut, with a Fed hike due today."
+  "NVDA": "Its delayed quarterly filing disclosed government probes into chip flows to restricted Chinese firms and a weakness in financial controls; CEO testifies to a House committee today.",
+  "ADBE": "Fell about 5-6% after giving weak fiscal 2027 revenue guidance.",
+  "WOOF": "Petco fell about 24% after lowering its 2026 sales outlook."
  },
  "sources": [
-  "https://www.investing.com/news/economy-news/trading-day-tech-rebound-doesnt-include-nvidia-5074870",
-  "https://finance.biggo.com/news/3f21c37c-a4f1-4ec1-ae77-87173a26f850",
-  "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-8-2026-ESMD77QWMYIIWTJ7MT7QYUKQP4/",
-  "https://tipranks.com/news/u-s-stock-futures-await-feds-interest-rate-decision",
-  "https://bytewire.news/u-s-stock-futures-slip-before-fed-rate-decision-nvidia-faces-wednesday-filing-deadline/",
-  "https://www.zerohedge.com/markets/futures-rebound-nvidia-races-beat-its-own-10-q-deadline-fed-day",
-  "https://tldrdailynews.com/news/business/markets/fed-rate-hike-looms-as-nvidia-filing-delays-and-oil-slides-5vv6uguoca"
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/",
+  "https://stocktitan.net/articles/stock-market-today-live-december-9-2026",
+  "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/",
+  "https://uk.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5028626",
+  "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92"
  ]
 }
