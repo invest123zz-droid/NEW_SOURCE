@@ -1,48 +1,48 @@
 {
- "date": "2026-12-15",
- "headline": "STI rebounded 0.9% to 4,822 on Monday (UOB +1.9%, Sembcorp +3.9%), but Wall Street fell 1.2% overnight into a correction as banks and chips faded. Oracle's cloud beat lifted US futures slightly, yet Japan, Korea and Hong Kong futures point lower. China November data due today.",
+ "date": "2026-12-16",
+ "headline": "STI fell 1.3% to 4,759.52 on Tuesday as banks slid (DBS -2.2%). Wall Street fell again overnight: Dow -1.6%, S&P 500 -1.3%, Nasdaq -0.9%, Nvidia -3.6%, on AI-profit worries and more Fed hikes priced for 2027. China's November output, retail sales and investment all missed forecasts.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; Wall Street's slide back into a correction (S&P 500 -1.2%) is a general headwind, but nothing points one way for a month."
+   "why": "No clear Singapore news for this sector since Tuesday's close; a second day of broad US selling (over 80% of S&P 500 stocks fell) is a general headwind, but nothing points one way for a month."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No Singapore telco news. US communication stocks fell about 1.9% overnight, but the US 10-year yield eased to 4.86%, which helps yield stocks. Mixed, so neutral."
+   "why": "No Singapore telco news. The US 10-year yield eased to 4.83%, which helps yield stocks, but markets are risk-off. Mixed, so neutral."
   },
   {
    "sector": "Consumer Durables",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; rising rates and weak US stocks are a mild headwind."
+   "chance": "about 45% up, low confidence",
+   "why": "No clear Singapore news for this sector since Tuesday's close; weak China retail sales (+0.5% vs 0.7% expected) and high rates are a mild headwind."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; China pledged more government spending next year and November retail sales (forecast +0.7%) are due today, but no clear direction yet."
+   "chance": "about 45% up, low confidence",
+   "why": "No clear Singapore news for this sector since Tuesday's close; China's November retail sales rose only 0.5%, missing forecasts, which is soft for regional consumer demand but not decisive."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; no catalyst either way."
+   "why": "No clear Singapore news for this sector since Tuesday's close; Genting Singapore was the most active stock Tuesday, but no news gives a direction."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; China's November activity data, due today, may move regional trade names."
+   "chance": "about 45% up, low confidence",
+   "why": "No clear Singapore news for this sector since Tuesday's close; China's industrial output (+4.6% vs 5% expected) and investment (-8.9% Jan-Nov) missed forecasts, a mild drag on regional trade names."
   },
   {
    "sector": "Electronic Technology",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "AEM rebounded 5.8% Monday, but US chip stocks gave up early gains overnight (Micron +6.6% to -2.3%) and Asian futures point lower. Oracle's cloud beat helps, but its negative free cash flow keeps AI-funding doubts alive.",
+   "why": "US chip stocks fell again: Nvidia -3.6% and now down by half from its October high, on worries about AI company profits. Taiwan and Korea fell sharply Tuesday. Weak lead for SGX tech names.",
    "stocks": [
     "AWX",
     "V03",
@@ -53,13 +53,13 @@
    "sector": "Energy Minerals",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Brent was flat at $84.78 overnight after hitting a four-month low last week; WTI eased to about $77.4. Nothing new to lift oil, so the soft view stays, with low confidence."
+   "why": "Brent fell 1.9% to $83.17 overnight, and China's weak November data adds to demand worries. Soft view kept, low confidence."
   },
   {
    "sector": "Finance",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Local banks bounced Monday (UOB +1.9%, OCBC +0.8%, DBS +0.5%), but US banks led Wall Street's fall overnight on worries that high rates will raise defaults, and markets expect more Fed hikes in 2027. REITs may gain from lower yields.",
+   "why": "Local banks fell Tuesday (DBS -2.2%, UOB -1.7%, OCBC -1.6%) and US banks fell again overnight (JPMorgan -1.3%, Citi -1.9%) as markets price more Fed hikes. Slightly lower US yields may help REITs.",
    "stocks": [
     "D05",
     "O39",
@@ -71,19 +71,19 @@
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; defensive, but no catalyst either way."
+   "why": "No clear Singapore news for this sector since Tuesday's close; defensive, but no catalyst either way."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; Bristol Myers fell about 9% in the US on a trial setback, which says nothing about Singapore names."
+   "why": "No clear Singapore news for this sector since Tuesday's close; no catalyst either way."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Sembcorp's gains help the group, but the AI data-centre funding worry that hit Keppel and Seatrium last week is not settled. Mixed, so neutral."
+   "chance": "about 45% up, low confidence",
+   "why": "No clear Singapore news for this sector since Tuesday's close; AI data-centre funding worries (Nvidia down again) weigh on names tied to that theme, while Oracle's 9.9% rise shows the spending story is not dead. Mixed, so neutral."
   },
   {
    "sector": "Miscellaneous",
@@ -94,49 +94,49 @@
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; gold fell about 1.6% overnight and China data is due today; no clear one-month direction."
+   "chance": "about 45% up, low confidence",
+   "why": "No clear Singapore news for this sector since Tuesday's close; China's fixed-asset investment fell 8.9% in January-November, worse than expected, which is soft for materials demand, but no clear one-month direction."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Lower oil eases feedstock costs, but China demand is uncertain until today's November data. No clear direction."
+   "why": "Lower oil (Brent $83.17) eases feedstock costs, but weak China demand data offsets it. No clear direction."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 45% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; weak US industrials and lower Asian futures are a mild drag."
+   "why": "No clear Singapore news for this sector since Tuesday's close; China's factory output growth slowed to 4.6%, missing forecasts, and US stocks fell broadly; a mild drag."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Monday's close; Hongkong Land and other Jardine names were weak Monday; no direction."
+   "chance": "about 45% up, low confidence",
+   "why": "DFI Retail was the STI's worst stock Tuesday (-3.3% to US$3.47), and China retail sales were weak, but there is no company-specific bad news. Neutral."
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Oracle's cloud sales more than doubled to $10 billion, beating estimates, and its shares rose after hours, but US tech fell 1.9% Monday and Oracle's free cash flow was -$24.4 billion. Mixed, so neutral."
+   "why": "Oracle rose 9.9% and Cloudflare 10.3% overnight, but the Nasdaq fell 0.9% and is now down for 2026 on AI-profit worries. Mixed, so neutral."
   },
   {
    "sector": "Transportation",
    "view": "up",
    "chance": "about 55% up, low confidence",
-   "why": "Oil stays near a four-month low (Brent $84.78), which keeps fuel costs down for airlines; SIA rose on a JPMorgan upgrade last week. Weak markets are the risk.",
+   "why": "Sats was the STI's top gainer Tuesday (+2.2% to S$3.67) and China Aviation Oil rose 2%. Brent fell to $83.17, keeping fuel costs down for airlines. Weak markets are the risk.",
    "stocks": [
-    "C6L",
     "S58",
-    "C52"
+    "C6L",
+    "G92"
    ]
   },
   {
    "sector": "Utilities",
    "view": "up",
    "chance": "about 55% up, low confidence",
-   "why": "Sembcorp led the STI Monday (+3.9% to S$6.07) after a JPMorgan upgrade to Overweight last week on power demand; US utilities were the one sector up overnight (+0.8%) as yields eased.",
+   "why": "Defensive power names hold up better in a sell-off, the US 10-year yield eased to 4.83%, and Sembcorp's JPMorgan upgrade on power demand last week still stands. Low confidence.",
    "stocks": [
     "U96"
    ]
@@ -144,13 +144,11 @@
  ],
  "avoid": {},
  "sources": [
-  "https://longbridge.com/en/news/308662861",
-  "https://www.961bbb.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/",
-  "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
-  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
-  "https://www.swissinfo.ch/eng/us-stock-futures-rise-as-oracle-beat-lifts-tech:-markets-wrap/92541958",
-  "https://investinglive.com/news/economic-and-event-calendar-in-asia-15-december-2026-china-data-preview/",
-  "https://thelibraryestate.com/singapore-markets-closing-report-sti-closes-2-57-lower-at-4783-02-as-banks-lead-a-regional-selloff-dec-11-2026/",
-  "https://www.asiaone.com/money/singapore-banks-shares-slip-fed-rate-hike"
+  "https://longbridge.com/en/news/308791058",
+  "https://www.kucoin.com/news/flash/singapore-stocks-dip-1-3-amid-regional-market-retreat",
+  "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/",
+  "https://www.clickondetroit.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+  "https://www.business-standard.com/world-news/china-s-industrial-output-growth-slows-to-4-6-in-nov-retail-sales-rise-126121500158_1.html",
+  "https://www.marketscreener.com/news/china-s-factory-output-slows-in-november-retail-sales-pick-up-slightly-ce7850dedc80f426"
  ]
 }
