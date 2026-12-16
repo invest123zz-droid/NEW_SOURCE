@@ -1,19 +1,19 @@
 {
- "date": "2026-12-15",
- "headline": "Monday reversed early gains: S&P 500 -1.15%, Nasdaq -1.18%, Dow -1.01%, about 10% below the October record. Chips and banks led losses as Fed officials talked of more hikes. Oracle beat and rose ~4% after hours. PPI and Anthropic's lockup expiry come today; Micron reports Thursday.",
+ "date": "2026-12-16",
+ "headline": "Tuesday all 11 sectors fell: S&P 500 -1.3% to 6,893, Dow -1.6% (now down for 2026), Nasdaq -0.9%. Core PPI rose 0.4%, double forecasts, and NY Fed's Williams backed more hikes; ~83% odds of a January hike. Oracle +9.9%. Futures dip; retail sales today, Micron and Nike Thursday.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. The whole market is weak on talk of more Fed hikes, which does not single this sector out.",
+   "why": "No clear sector news. The whole market is weak on rate-hike worries, which does not single this sector out.",
    "stocks": []
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Communication services fell 1.9% Monday, but that was Meta and other internet names, not carriers. A 10-year yield near 4.86% still weighs on debt-heavy carriers.",
+   "why": "No carrier-specific news. A 10-year yield near 4.84% still weighs on debt-heavy carriers, but yields eased slightly Tuesday.",
    "stocks": [
     "T",
     "VZ",
@@ -24,7 +24,7 @@
    "sector": "Consumer Durables",
    "view": "down",
    "chance": "about 60% down, low confidence",
-   "why": "Fed officials expect more hikes and yields stay near 4.9%, which hurts home builders. Stellantis plans to idle nine North American plants. Lennar reports this week.",
+   "why": "Core PPI came in hot and futures price about 83% odds of a January hike, which keeps mortgage rates high for home builders and car loans costly. Home Depot fell 2.7% Tuesday.",
    "stocks": [
     "LEN",
     "DHI",
@@ -36,7 +36,7 @@
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Staples dipped 0.3% Monday with no clear news. Nike reports this week, so wait for its outlook.",
+   "why": "No clear sector news. Nike reports Thursday, so wait for its outlook.",
    "stocks": [
     "NKE"
    ]
@@ -45,7 +45,7 @@
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Oil near $77 keeps fuel costs lower for travel, but rate-hike worries hit spending. Carnival reports this week.",
+   "why": "Oil near a four-month low keeps fuel costs down for travel, but rate-hike worries and a weak market hurt spending names. Retail sales data comes today.",
    "stocks": [
     "CCL",
     "RCL"
@@ -62,19 +62,18 @@
    "sector": "Electronic Technology",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Chips sold off again (Intel, TI, Qualcomm about -5%; Nvidia near a 52-week low) on AI-financing worries and Nvidia's export probes. Micron's results Thursday could swing it either way.",
+   "why": "Nvidia fell 3.6% to a new 2026 low and AI-profit worries persist; core PPI was lifted by record AI hardware price gains, adding to hike fears. Micron's results Thursday could swing chips either way.",
    "stocks": [
     "MU",
-    "AVGO",
-    "WDC",
-    "STX"
+    "NVDA",
+    "AVGO"
    ]
   },
   {
    "sector": "Energy Minerals",
    "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Oil steadied near $77.50 Monday but sits near its lowest since August as hopes of easing Iran tensions cut the war premium. Energy stocks fell 0.9%.",
+   "chance": "about 60% down, low confidence",
+   "why": "Energy was the worst sector Tuesday (about -2.3%) as WTI fell to about $76, its lowest close since early August, on demand worries and big new hedge-fund short bets. Chevron fell 2.8%.",
    "stocks": [
     "XOM",
     "CVX",
@@ -85,25 +84,25 @@
    "sector": "Finance",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Financials fell a fourth day and regional banks an 11th, on cyberattack fears and Fed talk of more hikes; RBC warned further hikes could hurt banks. JPMorgan fell almost 3%.",
+   "why": "Financials fell about 1.6% as Fed officials lined up behind more hikes and bitcoin slid (Coinbase -5%, Robinhood -4%). American Express and Visa each fell about 3%.",
    "stocks": [
     "JPM",
-    "BAC",
-    "WFC"
+    "AXP",
+    "V"
    ]
   },
   {
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. Health care fell 0.6% Monday with the market.",
+   "why": "No clear sector news. Health care fell with the market.",
    "stocks": []
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Bristol Myers Squibb fell over 8% after a blood-thinner trial failed, but that is company news, not a sector trend.",
+   "why": "Pfizer fell about 4.9% after guiding 2027 revenue below 2026, and Bristol Myers dropped Monday on a failed trial, but these are company news, not a sector trend.",
    "stocks": []
   },
   {
@@ -123,30 +122,31 @@
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "Materials fell 1.5% and gold 1.5% to about $3,685 Monday, but there is no clear month-long driver either way.",
+   "chance": "about 50% up, low confidence",
+   "why": "Materials fell about 2.2% Tuesday, but gold rose about 1% to roughly $3,700-3,730; no clear month-long driver either way.",
    "stocks": []
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news; cheaper oil helps input costs a little.",
+   "why": "No clear sector news; cheaper oil helps input costs a little, while the materials sell-off weighs.",
    "stocks": []
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Industrials fell about 0.8% with the market. No sector-wide news.",
+   "chance": "about 45% up, low confidence",
+   "why": "Industrials fell about 1.8% and Honeywell 3.1% with the market and rate fears. No sector-wide news, so no clear month-long call.",
    "stocks": []
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Consumer discretionary was flat Monday. Jefferies cut Costco to hold and Guggenheim downgraded RH (-9%), but those are single-company calls.",
+   "why": "November retail sales come today (expected flat). Home Depot fell 2.7% Tuesday. Wait for the data.",
    "stocks": [
+    "HD",
     "COST"
    ]
   },
@@ -154,11 +154,10 @@
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Oracle beat on revenue and guidance (+4% after hours) but burned $24.4B of cash. Microsoft and Meta fell, and up to 300M Anthropic shares unlock today, which may add selling.",
+   "why": "Oracle jumped 9.9% after an 80% cloud revenue jump and saying its plans through 2030 are funded, but the wider AI-profit doubt and rate fears offset it.",
    "stocks": [
     "ORCL",
-    "MSFT",
-    "ANT"
+    "MSFT"
    ]
   },
   {
@@ -172,21 +171,22 @@
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Utilities led Monday (+0.8%) as a safe spot and yields eased, but they fell 2.5% Friday, so no clear trend.",
+   "why": "Treasury yields eased a little Tuesday, which helps utilities, but all sectors fell and hike odds are high, so no clear trend.",
    "stocks": []
   }
  ],
  "avoid": {
-  "BMY": "An experimental blood thinner failed a late-stage trial and the stock fell over 8%.",
-  "BA": "Reports said a 777X engine design fix failed validation testing; the stock fell about 5%.",
-  "NVDA": "Export-practice investigations and doubts about the CEO's future are unresolved; the stock sits near a 52-week low."
+  "PFE": "Guided 2027 revenue to $58-61B, below its 2026 range, and the stock fell about 4.9%.",
+  "BMY": "An experimental blood thinner failed a late-stage trial on Monday and the stock fell over 8%.",
+  "NVDA": "Fell 3.6% to a new 2026 low, down about 36% this year, with AI-profit doubts unresolved."
  },
  "sources": [
-  "https://etf.net/news/stocks-fall-on-ai-bank-worries-2026-12-14",
-  "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html",
-  "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/",
-  "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-midday-dec-14-markets-edge-higher-as-tech-steadies-oracle-gains-ahead-of-earnings/",
-  "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw",
-  "https://buttondown.com/Ringside/archive/ringside-post-bell-december-11/"
+  "https://pro.thestreet.com/stock-market-today/2026-12-15",
+  "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
+  "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+  "https://atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight",
+  "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/",
+  "https://pro.thestreet.com/stock-market-today/early-gains-fade-as-every-major-index-turns-lower",
+  "https://finviz.com/news/433394/dow-extends-losing-streak-as-tech-rally-fades"
  ]
 }
