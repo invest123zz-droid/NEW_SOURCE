@@ -1,154 +1,157 @@
 {
- "date": "2026-12-17",
- "headline": "STI slipped 0.1% to 4,754.80 on Wednesday as S-REITs fell almost 1% with net outflows. Wall Street rebounded overnight (S&P 500 +1.2%, Nasdaq +1.5%) led by chip stocks, but oil jumped about 3.6% and US yields rose. Micron results due Thursday.",
+ "date": "2026-12-18",
+ "headline": "STI fell 1.4% to 4,687.85 Thursday, nearly 20% off its record, as DBS, OCBC and UOB slid on earnings misses. Wall Street then rallied hard (S&P 500 +3.2%, Nasdaq +4.1%) on chips, but Micron fell about 6% after hours. Oil rose again on tanker attacks.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; Wall Street's 1.2% rebound helps mood, but rising US yields and a hawkish Fed speaker cancel it out."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No Singapore telco news. The US 10-year yield rose to about 4.89%, a mild drag on yield stocks, but defensive demand offsets it."
+   "why": "No fresh Singtel news. A broker note lists Singtel as a chance outside banks, but that is an opinion, not news, so no clear direction.",
+   "stocks": [
+    "Z74"
+   ]
   },
   {
    "sector": "Consumer Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; US retail sales were steady and the control group beat forecasts (+0.7%), but that says little for SGX names."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; no catalyst either way."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; no catalyst either way."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; higher oil and a stronger US dollar are mixed for trading houses."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Electronic Technology",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "US chip stocks bounced hard overnight (Micron about +8%, AMD +9%, Nvidia +3%), but after a long slide one day is not a trend, and Micron reports Thursday. Addvalue won US$5.5m of new orders.",
+   "view": "up",
+   "chance": "about 55% up, low confidence",
+   "why": "US chip stocks surged Thursday (Nasdaq +4.1%, Nvidia up about 10%), and Venture and AEM rose in Singapore. Micron beat estimates but fell about 6% after hours, so the chip mood is fragile.",
    "stocks": [
-    "AWX",
     "V03",
-    "A31"
+    "AWX",
+    "558"
    ]
   },
   {
    "sector": "Energy Minerals",
    "view": "neutral",
    "chance": "about 55% up, low confidence",
-   "why": "US crude jumped about 3.6% to $78.8 on a surprise US stock draw and Strait of Hormuz tensions, reversing Tuesday's drop. Oil has swung both ways this month, so no firm view."
+   "why": "Tanker attacks in the Middle East keep pushing oil up, which helps oil-linked names, but banks forecast an oil surplus next year, so the month view stays neutral."
   },
   {
    "sector": "Finance",
    "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "S-REITs fell 0.98% Wednesday with S$31.9m of net outflows (Keppel DC REIT, CapitaLand Ascendas REIT worst), and US yields rose again with a Fed governor saying inflation progress has stalled. Banks were steadier.",
+   "chance": "about 40% up, low confidence",
+   "why": "STI fell 1.4% Thursday as DBS, OCBC and UOB dropped 2-3% on earnings misses and higher deposit costs, and global rate hikes weigh on REITs. JPMorgan calls the fall overdone, so confidence is low.",
    "stocks": [
-    "AJBU",
-    "A17U",
-    "M44U",
-    "C38U",
-    "D05"
+    "D05",
+    "O39",
+    "U11",
+    "C38U"
    ]
   },
   {
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; US healthcare gained overnight, but there is no local catalyst."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; no catalyst either way."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; the AI-chip rebound eases data-centre worries a little, but it is one day after a long slide."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Miscellaneous",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this group."
+   "why": "Hongkong Land and Jardine Matheson rose against the falling STI Thursday, but there is no clear news that sets a month-long direction.",
+   "stocks": [
+    "H78",
+    "J36"
+   ]
   },
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; gold fell about 1.7% overnight and the US dollar rose, a mild drag."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Oil rose about 3.6%, raising feedstock costs, but there is no specific Singapore news. No clear direction."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; US industrials lagged Wednesday's rally; no clear one-month direction."
+   "chance": "about 45% up, low confidence",
+   "why": "Seatrium was the weakest STI stock Thursday (down 3%), with no specific news found; no clear direction for the sector.",
+   "stocks": [
+    "5E2"
+   ]
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; no company-specific news."
+   "why": "No clear Singapore news for this sector since Thursday's close; Wall Street's strong tech rally helps mood, but rising global interest rates and a weak STI cancel it out."
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "The Nasdaq rose 1.5% overnight on chips, but it is still down this week; one rebound day is not enough for a view."
+   "why": "The US tech rally helps mood, but AI and data-centre worries were named as a cause of the STI's slide, so no clear direction."
   },
   {
    "sector": "Transportation",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Oil rose about 3.6% and US airline stocks fell on it. SIA's November passengers rose only 0.5% and its load factor fell. Turned to neutral from up.",
-   "stocks": [
-    "C6L",
-    "S58"
-   ]
+   "chance": "about 45% up, low confidence",
+   "why": "Higher oil after Middle East tanker attacks raises fuel costs for airlines and shippers; not strong enough news to call a month-long fall."
   },
   {
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close; defensive, but rising US yields (10-year about 4.89%) weigh on yield-type stocks.",
-   "stocks": [
-    "U96"
-   ]
+   "why": "No clear utility news; rising global interest rates are a mild headwind for dividend stocks."
   }
  ],
  "avoid": {},
  "sources": [
-  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
-  "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes",
-  "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/",
-  "https://www.kucoin.com/news/flash/singapore-reits-dip-0-98-amid-net-outflows-and-11-yielders",
-  "https://www.kucoin.com/news/flash/singapore-stocks-update-sia-sgx-venture-corp-addvalue-technologies-manulife-us-reit",
-  "https://tradingeconomics.com/singapore/stock-market"
+  "https://longbridge.com/en/news/309041122",
+  "https://www.newsminimalist.com/articles/singapore-banks-drag-sti-20percent-below-record-as-dbs-drops-under-sdollar60-7e49150e",
+  "https://longbridge.com/en/news/309108378",
+  "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+  "https://www.fxleaders.com/news/2026/12/17/micron-tops-estimates-as-revenue-soars-but-mu-dives-after-earnings/",
+  "https://www.energyconnects.com/news/oil/2026/december/oil-steadies-but-middle-east-tanker-attacks-keep-market-on-edge/"
  ]
 }
