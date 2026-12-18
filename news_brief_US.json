@@ -1,173 +1,36 @@
 {
- "date": "2026-12-17",
- "headline": "Wednesday chips led a rebound: S&P 500 +1.1% to ~6,970, Nasdaq +1.4%, Dow +0.4%. Micron +7% on an $8.5B Apple deal; oil +3%. Retail sales flat; ~83% odds of a January Fed hike, 10-year near 4.9%. Futures +0.1%; Micron and Nike report after today's close.",
+ "date": "2026-12-18",
+ "headline": "Thursday's big rebound: S&P 500 +3.2% to 7,197, Nasdaq +4.1%, Dow +2.2%, chip index +8.7% after Lutnick eased Nvidia-China fears. But Micron fell ~4-8% after hours despite a beat, Nike missed, the 10-year hit ~4.99% and oil stays high. One strong day is not a trend.",
  "sectors": [
-  {
-   "sector": "Commercial Services",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Cintas and FactSet report before the open today; otherwise no clear sector news. Rising rate-hike odds weigh on the whole market.",
-   "stocks": [
-    "CTAS",
-    "FDS"
-   ]
-  },
-  {
-   "sector": "Communications",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "No sector-specific news. Telecoms act like bonds, and the 10-year yield near 4.9% with ~83% odds of a January Fed hike is a mild headwind.",
-   "stocks": []
-  },
-  {
-   "sector": "Consumer Durables",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "November retail sales were flat. Higher rates hurt big-ticket buying, but no clear new news for the sector.",
-   "stocks": []
-  },
-  {
-   "sector": "Consumer Non-Durables",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Altria raised its offer for Imperial Brands; General Mills reports before the open and Nike after the close today. Mixed, no clear direction.",
-   "stocks": [
-    "MO",
-    "GIS",
-    "NKE"
-   ]
-  },
-  {
-   "sector": "Consumer Services",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "Flat November retail sales and rising rate-hike odds point to a cooler consumer, but nothing clearly moves the sector.",
-   "stocks": []
-  },
-  {
-   "sector": "Distribution Services",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear sector news.",
-   "stocks": []
-  },
-  {
-   "sector": "Electronic Technology",
-   "view": "up",
-   "chance": "about 60% up, low confidence",
-   "why": "Chip stocks rebounded hard Wednesday: Micron +7-8% on an $8.5B US memory deal with Apple, AMD +8-9%, semiconductor index up about 6-7%. Micron results after the close today are the big test.",
-   "stocks": [
-    "MU",
-    "AMD",
-    "QCOM",
-    "NVDA",
-    "JBL"
-   ]
-  },
-  {
-   "sector": "Energy Minerals",
-   "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "Oil rose about 3% Wednesday (Brent near $86-88, WTI near $78-80) amid ongoing Middle East supply attacks, and energy has been the market's support. One-day moves can reverse.",
-   "stocks": []
-  },
-  {
-   "sector": "Finance",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Regional banks bounced after 12 straight losing sessions, but financials lagged early Wednesday. Higher yields help lending margins yet hurt credit; mixed.",
-   "stocks": []
-  },
-  {
-   "sector": "Health Services",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "UnitedHealth was reported raising its 2026 earnings guidance, but health care was among the weaker sectors early Wednesday. No clear direction.",
-   "stocks": []
-  },
-  {
-   "sector": "Health Technology",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "Health care fell about 1% early Wednesday while money rotated into chips. No clear sector news.",
-   "stocks": []
-  },
-  {
-   "sector": "Industrial Services",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear sector news; higher oil can help oilfield services a little.",
-   "stocks": []
-  },
-  {
-   "sector": "Miscellaneous",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No clear sector news.",
-   "stocks": []
-  },
-  {
-   "sector": "Non-Energy Minerals",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Gold swung on Wednesday as the dollar firmed and is back near $3,700 this morning; copper edged up. No clear direction.",
-   "stocks": []
-  },
-  {
-   "sector": "Process Industries",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "Weak November factory output (manufacturing -0.2%) and higher oil input costs are a mild headwind; not clear enough to call down.",
-   "stocks": []
-  },
-  {
-   "sector": "Producer Manufacturing",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Caterpillar rose on a Barclays upgrade, but November manufacturing output fell 0.2%, missing forecasts. Mixed.",
-   "stocks": []
-  },
-  {
-   "sector": "Retail Trade",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "November retail sales were flat (in line), and CarMax reports today. Rising rate-hike odds weigh on shoppers; not a clear down call.",
-   "stocks": [
-    "KMX"
-   ]
-  },
-  {
-   "sector": "Technology Services",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Accenture reports before the open today. Software did not join the chip rally, and high yields hurt richly valued stocks.",
-   "stocks": [
-    "ACN"
-   ]
-  },
-  {
-   "sector": "Transportation",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "Oil up about 3% raises fuel costs for airlines and truckers; no other clear news.",
-   "stocks": []
-  },
-  {
-   "sector": "Utilities",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "The 10-year yield near 4.9% and ~83% odds of a January Fed hike (Goldman moved its last-hike call to January) make bond-like utilities less attractive.",
-   "stocks": []
-  }
+  {"sector": "Commercial Services", "view": "neutral", "chance": "about 50% up, low confidence", "why": "No clear sector news. Rising yields (10-year near 5%) and Fed hike talk are a mild headwind for the whole market.", "stocks": []},
+  {"sector": "Communications", "view": "neutral", "chance": "about 45% up, low confidence", "why": "No sector-specific news. Telecoms trade like bonds, and the 10-year yield rose to about 4.99% with a Fed official talking of more hikes in 2027.", "stocks": []},
+  {"sector": "Consumer Durables", "view": "down", "chance": "about 40% up, low confidence", "why": "Higher borrowing costs (2-year 4.81%, 10-year ~4.99%) and inflation near 3.7% hurt big-ticket buying; Micron also flagged weak consumer markets.", "stocks": []},
+  {"sector": "Consumer Non-Durables", "view": "neutral", "chance": "about 45% up, low confidence", "why": "Nike missed again (sales -11%, Greater China -29%) but kept guidance; staples like P&G and Coca-Cola slipped as money rotated into tech. Mixed.", "stocks": ["NKE", "PG", "KO"]},
+  {"sector": "Consumer Services", "view": "neutral", "chance": "about 45% up, low confidence", "why": "No clear sector news. High energy prices and rising rates squeeze consumer spending, but jobless claims are very low.", "stocks": []},
+  {"sector": "Distribution Services", "view": "neutral", "chance": "about 50% up, low confidence", "why": "No clear sector news this session.", "stocks": []},
+  {"sector": "Electronic Technology", "view": "up", "chance": "about 55% up, low confidence", "why": "Chips jumped 8.7% as Lutnick said Nvidia chips 'unlikely' went directly to China; Micron beat and guided $68B. But Micron fell after hours and Nvidia probes and export rules are still open, so be careful.", "stocks": ["NVDA", "AMD", "ARM", "MU", "AVGO"]},
+  {"sector": "Energy Minerals", "view": "up", "chance": "about 55% up, low confidence", "why": "Oil rose again on Thursday; Brent is near $90 with the Iran war and attacks on ships near Iran this week keeping supply worries alive.", "stocks": []},
+  {"sector": "Finance", "view": "neutral", "chance": "about 50% up, low confidence", "why": "Higher yields help bank lending margins, but rising rates can hurt credit. Robinhood rose about 10% after applying for a national trust bank charter.", "stocks": ["HOOD"]},
+  {"sector": "Health Services", "view": "neutral", "chance": "about 50% up, low confidence", "why": "No clear sector news this session.", "stocks": []},
+  {"sector": "Health Technology", "view": "neutral", "chance": "about 50% up, low confidence", "why": "Defensive drug names like Lilly and J&J slipped as money moved into tech; no clear sector-wide news.", "stocks": ["LLY", "JNJ"]},
+  {"sector": "Industrial Services", "view": "neutral", "chance": "about 50% up, low confidence", "why": "No clear sector news. AI data-center building supports some names, but higher rates raise project costs.", "stocks": []},
+  {"sector": "Miscellaneous", "view": "neutral", "chance": "about 50% up, low confidence", "why": "No clear news for this group.", "stocks": []},
+  {"sector": "Non-Energy Minerals", "view": "neutral", "chance": "about 50% up, low confidence", "why": "Gold rose with a weaker dollar, but rising real yields can cap metals. No clear direction.", "stocks": []},
+  {"sector": "Process Industries", "view": "neutral", "chance": "about 45% up, low confidence", "why": "High oil prices raise input costs for chemicals; no specific sector news.", "stocks": []},
+  {"sector": "Producer Manufacturing", "view": "neutral", "chance": "about 50% up, low confidence", "why": "No clear sector news. Rising rates and a slowing Europe weigh, AI capex helps some suppliers.", "stocks": []},
+  {"sector": "Retail Trade", "view": "neutral", "chance": "about 45% up, low confidence", "why": "Holiday season under way, but high fuel prices and rising rates pressure shoppers. No clear new sector news.", "stocks": []},
+  {"sector": "Technology Services", "view": "up", "chance": "about 55% up, low confidence", "why": "AI software and cloud names rebounded with chips; neocloud stocks like CoreWeave led and Anthropic hit a record. Nasdaq 100 is still in correction, so the trend is not yet confirmed.", "stocks": ["CRWV", "ANT"]},
+  {"sector": "Transportation", "view": "down", "chance": "about 40% up, low confidence", "why": "Brent near $90 and ship attacks near Iran raise fuel costs for airlines, truckers and shippers.", "stocks": []},
+  {"sector": "Utilities", "view": "down", "chance": "about 40% up, low confidence", "why": "Utilities act like bonds: the 10-year yield rose to about 4.99% and the 30-year to 5.38%, with Fed and ECB hikes in the air.", "stocks": []}
  ],
- "avoid": {},
+ "avoid": {
+  "NKE": "Missed sales and profit again (Greater China sales -29%) and still guides to a high-single-digit sales decline this fiscal year."
+ },
  "sources": [
-  "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-  "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/",
-  "https://www.world-today-news.com/u-s-stocks-end-losing-streak-as-chipmakers-surge-on-micron-apple-deal-tsmc-plan/",
-  "https://primexbt.com/news/sp-500-and-nasdaq-rise-as-micron-leads-chip-rebound-after-8-5-billion-apple-deal/",
-  "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november",
-  "https://www.icmarkets.com.au/blog/us-stock-futures-edge-higher-after-tech-rebound-17th-december-2026-ic-markets/",
-  "https://www.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5090741"
+  "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-17",
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+  "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+  "https://www.benzinga.com/markets/earnings/26/12/64278283/nike-posts-q2-double-miss-affirms-fy27-outlook"
  ]
 }
