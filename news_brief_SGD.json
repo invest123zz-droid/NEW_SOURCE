@@ -1,18 +1,18 @@
 {
- "date": "2026-12-23",
- "headline": "The STI edged up 0.2% to 4,784 on Tuesday even as DBS, OCBC and UOB slipped. Overnight the S&P 500 fell 0.4% and US chip stocks 4.6% on an AI chip export bill and an Nvidia credit downgrade. Brent jumped to about $94 on wider tanker attacks, and the US 10-year yield is near 5%.",
+ "date": "2026-12-24",
+ "headline": "The STI rose 0.5% to 4,806 on Wednesday as Trump voiced doubts about the AI chip export bill. Overnight the S&P 500 gained 0.8% and Brent fell 3.5% to $90.65. But US 10-year yields are about 5.02% after hot inflation data, and the chip bill must be decided by year end.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No fresh telco news since Tuesday's close. StarHub is raising cash by selling its Ensign stake, but analysts quoted in November saw no real recovery in mobile prices before late 2028.",
+   "why": "No fresh telco news was found since Wednesday's close. Singtel rose 0.7% on Tuesday, but nothing in the reports read changes the one-month picture.",
    "stocks": [
     "Z74",
     "CC3"
@@ -22,31 +22,31 @@
    "sector": "Consumer Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Electronic Technology",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "The US chip index fell 4.6% and an Asian chip gauge 3.2% after Congress sent Trump an AI chip export bill and China warned of countermeasures. AEM fell 4.4% Tuesday. Low confidence: the bill is unsigned and much is priced in.",
+   "view": "neutral",
+   "chance": "about 50% up, low confidence",
+   "why": "Trump hinted he may veto the AI chip export bill, and Nvidia rebounded about 4% after Tuesday's rout. But Congress has the votes to override and China threatens to retaliate. He must act by year end, so it could go either way.",
    "stocks": [
     "V03",
     "AWX"
@@ -56,7 +56,7 @@
    "sector": "Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Brent jumped 3.6% to $93.90 as tanker attacks spread to Iraq and the UAE. Much of the rise is a risk premium in thin holiday trade, and Saudi exports have been rising, so it could reverse. No clear month view.",
+   "why": "Brent fell 3.5% to $90.65 after Trump said no strikes on Iran were planned for now, yet drones hit three more tankers off Iraq. Prices can swing sharply both ways in thin holiday trade.",
    "stocks": [
     "RE4"
    ]
@@ -65,7 +65,7 @@
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "DBS, OCBC and UOB slipped Tuesday with no clear cause. Brokers find REITs cheap after a drop of about 17% this year, but US 10-year yields near 5% and higher SORA lift their borrowing costs. Balanced.",
+   "why": "November core inflation rose to 1.9%, above forecasts, but most economists expect MAS to hold in January. US 10-year yields near 5.02% and likely Fed hikes weigh on REITs, while firmer rates can help bank margins. Balanced.",
    "stocks": [
     "D05",
     "O39",
@@ -78,64 +78,64 @@
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "Koh Brothers Eco rose nearly 6% Wednesday after its unit settled a dispute with a joint venture partner. That is one small company, with undisclosed terms, and says little about the whole sector.",
+   "stocks": [
+    "5HV"
+   ]
   },
   {
    "sector": "Miscellaneous",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Wilmar was Tuesday's weakest STI stock, down 1.4%, but no news was found that explains it or changes the month view.",
-   "stocks": [
-    "F34"
-   ]
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Tuesday's close. The STI edged up 0.2%, but Asian chip shares fell, oil jumped to about $94 and US 10-year yields sit near 5%, so no clear direction."
+   "why": "No clear Singapore news for this sector since Wednesday's close. The STI rose 0.5%, Wall Street gained and oil eased, but US 10-year yields are just above 5% and more Fed hikes are expected, so no clear direction."
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "The US AI chip export bill could slow AI spending in the region, but it is not yet signed and no SGX-listed name in this sector was seen in the reports read."
+   "why": "The US AI chip export bill could slow AI spending in the region, but Trump may veto it and no SGX-listed name in this sector was seen in the reports read."
   },
   {
    "sector": "Transportation",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Brent rose to about $94 as tanker attacks spread, which keeps jet fuel dear. Singapore Airlines' half-year profit already fell 43.9% on fuel costs. Low confidence: demand is healthy and part of this is priced in.",
+   "view": "neutral",
+   "chance": "about 50% up, low confidence",
+   "why": "Brent dropped 3.5% to $90.65, which helped US airline shares, but fuel is still dear and tankers are still being hit off Iraq. Wednesday's fall undoes much of Tuesday's jump, so the mild down view goes back to neutral.",
    "stocks": [
     "C6L"
    ]
@@ -144,26 +144,26 @@
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No fresh Sembcorp or utility news that changes the outlook since Tuesday's close. US 10-year yields near 5% are a mild headwind for dividend stocks.",
+   "why": "No fresh Sembcorp or utility news was found since Wednesday's close. US 10-year yields just above 5% are a mild headwind for dividend stocks.",
    "stocks": [
     "U96"
    ]
   }
  ],
  "avoid": {
-  "UD1U": "IREIT Global: a Berlin court ordered it and its subsidiaries to pay a former tenant about 7.5 million euros plus interest, which on its own pro forma figures would cut the 2026 payout per unit to 0.12 from 0.74 euro cents.",
-  "AWX": "AEM: US rival Cohu sued it in November over alleged trade-secret theft and wants an injunction; AEM denies the claims, but the shares have fallen sharply and Jefferies cut its rating in December."
+  "UD1U": "IREIT Global: a Berlin court ordered its subsidiaries to pay a former tenant about 7.5 million euros plus interest, and its own pro forma figures cut the payout per unit to 0.12 euro cents.",
+  "AWX": "AEM: US rival Cohu sued it over alleged trade-secret theft; the shares have fallen sharply since and Jefferies cut its rating in December."
  },
  "sources": [
-  "https://longbridge.com/en/news/309479832",
-  "https://longbridge.com/en/news/309427840",
-  "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
-  "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869926",
-  "https://stocknow.ai/en/breaking-news/rz0gfah1axexdszniuphjktb/daily-asia-pac-opening-news-23rd-december-2026",
-  "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
-  "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
-  "https://www.thestar.com.my/business/business-news/2026/12/17/singapore-reits-down-20-amid-higher-rates",
-  "https://www.singaporeair.com/en_UK/sg/about-us/information-for-investors/financial-results-and-briefings/News-Release-for-1H-FY2627/",
-  "https://littlebigreddot.com/aem-holdings-shares-halve-lawsuit-buy-small-position/"
+  "https://sg.finance.yahoo.com/news/singapore-shares-close-higher-donald-093835024.html",
+  "https://finimize.com/content/singapore-shares-rise-as-trump-questions-chip-export-restrictions",
+  "https://www.asiaone.com/singapore/singapores-core-inflation-rises-2026-november",
+  "https://www.kucoin.com/news/flash/singapore-core-inflation-rises-to-1-9-in-november-economists-predict-policy-hold",
+  "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
+  "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+  "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/",
+  "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326",
+  "https://www.reitsweek.com/2026/12/ireit-faces-legal-bill-after-losing-court-fight-with-former-tenant.html"
  ]
 }
