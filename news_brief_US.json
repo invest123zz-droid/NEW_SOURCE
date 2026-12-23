@@ -1,47 +1,42 @@
 {
- "date": "2026-12-22",
- "headline": "Stocks rose a fourth day Monday: S&P 500 +0.7% to 7,349, Dow and Nasdaq +0.5%, led by Alphabet. Chip-equipment stocks fell as Congress passed China export curbs. 10-year yield about 5.01%, Brent $90.61. Futures were slightly up overnight. Consumer confidence is due today, PCE inflation Wednesday.",
+ "date": "2026-12-23",
+ "headline": "Chip stocks dragged the market down Tuesday: S&P 500 -0.4% to 7,318, Nasdaq -1.1%, chip index -4.6%, after Congress passed China export curbs and S&P cut Nvidia's credit rating. Most other sectors rose midday. Brent is near $92.50, the 10-year yield about 5.02%. PCE inflation is due 8:30 am ET.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. A 10-year yield just above 5% and talk of more Fed hikes are a mild headwind for the whole market.",
-   "stocks": []
+   "why": "Paychex rose about 3% after beating quarterly expectations, but ADP's weekly data points to very slow hiring. No single direction.",
+   "stocks": [
+    "PAYX"
+   ]
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "AT&T, Verizon and T-Mobile agreed in principle to partner with AST SpaceMobile on satellite-to-phone service, but yields above 5% weigh on debt-heavy telecoms.",
-   "stocks": [
-    "TMUS",
-    "VZ",
-    "T"
-   ]
+   "why": "No major new sector news. Communication shares were up modestly midday Tuesday, but a 10-year yield near 5% weighs on debt-heavy telecoms.",
+   "stocks": []
   },
   {
    "sector": "Consumer Durables",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "GM (+7.4%) and Ford (+5.4%) jumped Monday, but a 10-year yield above 5% hurts buyers of cars and homes, and Hasbro fell 6.5%. The signals conflict.",
-   "stocks": [
-    "GM",
-    "F"
-   ]
+   "view": "down",
+   "chance": "about 60% down, medium confidence",
+   "why": "KB Home's orders fell 24% and it guided to weak margins. Consumer confidence dropped to 92.2, far below forecasts, and yields near 5% hurt home and car buyers.",
+   "stocks": []
   },
   {
    "sector": "Consumer Non-Durables",
-   "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Consumer staples were the weakest S&P 500 group Monday as money moved to big tech. Nike was cut to Sell by Williams Trading after last week's weak results.",
+   "view": "neutral",
+   "chance": "about 50% up, low confidence",
+   "why": "Staples were up about 0.7% midday Tuesday as money left chip stocks, and Flowers Foods jumped on an activist investor. Weak consumer confidence offsets this.",
    "stocks": []
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "The US box office had a record weekend, but sports-betting names such as DraftKings and Flutter fell sharply. No single direction.",
+   "why": "Mastercard says holiday restaurant spending rose 6%, but consumer confidence fell sharply in December. The signals conflict.",
    "stocks": []
   },
   {
@@ -53,31 +48,30 @@
   },
   {
    "sector": "Electronic Technology",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Congress passed tighter China chip export rules (House 331-0), not yet signed. KLA, Applied Materials and Lam fell 3-4% Monday, while Broadcom and Apple rose. The sector is split.",
-   "stocks": [
-    "AVGO",
-    "AAPL",
-    "NVDA"
-   ]
+   "view": "down",
+   "chance": "about 58% down, low confidence",
+   "why": "Congress passed tighter China chip export rules; Trump has not decided whether to sign. S&P cut Nvidia's credit rating to AA- with a negative outlook. The chip index fell 4.6%, so some of this is already priced in.",
+   "stocks": []
   },
   {
    "sector": "Energy Minerals",
    "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "Brent rose a fourth day to $90.61 after another tanker was hit off Oman, and energy was among Monday's best groups. A forecast 2027 oil surplus limits the upside.",
+   "chance": "about 57% up, low confidence",
+   "why": "New attacks on ships near Hormuz pushed US crude up about 3% Tuesday and lifted Exxon and Chevron. Brent eased to about $92.50 early Wednesday after Trump signaled no near-term strikes on Iran, so gains could reverse.",
    "stocks": [
     "XOM",
-    "CVX"
+    "CVX",
+    "COP"
    ]
   },
   {
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Higher yields can help lending margins, but markets price a strong chance of another Fed hike in January, which also raises credit worries. Capital One is buying Cars.com for about $993 million.",
-   "stocks": []
+   "why": "Financials were slightly higher midday Tuesday. High yields can help margins, but falling consumer confidence and possible further Fed hikes raise credit worries. Hartford was upgraded by Raymond James.",
+   "stocks": [
+    "HIG"
+   ]
   },
   {
    "sector": "Health Services",
@@ -90,16 +84,16 @@
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Mixed company news: AbbVie licensed an obesity drug in a deal worth up to $2.2 billion, while Novartis had a late-stage trial miss.",
+   "why": "Gilead rose 3.8% after FDA approval of its blood cancer cell therapy, but Cullinan fell 15.7% on early trial data. Good and bad company news, no sector direction.",
    "stocks": [
-    "ABBV"
+    "GILD"
    ]
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. Firmer oil could help oilfield services a little.",
+   "why": "Higher oil prices could help oilfield services a little, but oil slipped early Wednesday. No other clear news.",
    "stocks": []
   },
   {
@@ -113,59 +107,55 @@
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Gold fell about 1% and silver about 3% Monday as yields rose, while copper edged up. No single direction for the group.",
-   "stocks": []
+   "why": "Rare earth stocks jumped (MP Materials +14%) on fears China may restrict exports, but gold fell about 0.6% with yields near 5%. The rare earth move is already large.",
+   "stocks": [
+    "MP"
+   ]
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Oil near $90 raises input costs for chemical makers. No other clear news.",
+   "why": "FMC fell 12% after suspending its dividend and withdrawing its cash flow guidance, and higher oil raises input costs. FMC's trouble may be its own, so no sector call.",
    "stocks": []
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Industrials rose modestly Monday and Trane agreed to buy Baltimore Aircoil for $6.75 billion, but high rates are a headwind.",
-   "stocks": [
-    "TT"
-   ]
+   "why": "Industrials lagged Tuesday, and Eaton fell more than 4% early as data center suppliers dropped. The Richmond Fed factory index edged up to 4, which is a small offset.",
+   "stocks": []
   },
   {
    "sector": "Retail Trade",
-   "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Target (-4.6%), Best Buy (-4.2%) and Ulta (-3.8%) fell just before Christmas, but Amazon rose about 2%. No confirmed cause was found for the store declines.",
+   "view": "up",
+   "chance": "about 55% up, low confidence",
+   "why": "Mastercard says US holiday retail sales rose 5.7%, with online sales up 13.7%, and Visa also reported growth of about 5%. The sharp drop in consumer confidence keeps this low confidence.",
    "stocks": [
-    "AMZN"
+    "AMZN",
+    "COST",
+    "WMT"
    ]
   },
   {
    "sector": "Technology Services",
-   "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "Alphabet rose 2.7% on its new Gemini model and Microsoft and Meta gained, leading a fourth straight market rise. Rates above 5% and AI spending doubts keep confidence low.",
-   "stocks": [
-    "GOOGL",
-    "MSFT",
-    "META",
-    "CRWD",
-    "PANW"
-   ]
+   "view": "neutral",
+   "chance": "about 50% up, low confidence",
+   "why": "Cadence (-13.9%) and Synopsys (-10.7%) sank on fears the China export bill could reach chip design software. Rates near 5% also weigh, though strong online spending helps some internet names.",
+   "stocks": []
   },
   {
    "sector": "Transportation",
    "view": "down",
    "chance": "about 55% down, low confidence",
-   "why": "Brent above $90 and new tanker attacks raise fuel costs for airlines and truckers. Berkshire's stake of over 10% in Delta is a partial offset.",
+   "why": "Brent above $90 and more ship attacks near Hormuz raise fuel costs for airlines and truckers. Goldman still named airline picks for 2027, so confidence is low.",
    "stocks": []
   },
   {
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Vistra jumped 6.5% on a nuclear project with X-energy and Amazon, but a 10-year yield above 5% makes bond-like utilities less attractive.",
+   "why": "Utilities rose about 0.5% Tuesday and PJM's power capacity auction cleared at its price cap, but a 10-year yield near 5% makes bond-like utilities less attractive.",
    "stocks": [
     "VST",
     "CEG"
@@ -173,21 +163,24 @@
   }
  ],
  "avoid": {
-  "NKE": "Cut to Sell by Williams Trading on Monday, days after reporting falling sales and guiding to a further decline.",
-  "NBIS": "Cut to Neutral by Cantor on Monday over capacity delays, with fourth-quarter revenue expected below guidance.",
-  "LRCX": "Reported to get about a third of sales from China, which the chip-tool export bill passed by Congress (not yet signed) could hurt.",
-  "KLAC": "Reported to get about a third of sales from China, which the chip-tool export bill passed by Congress (not yet signed) could hurt."
+  "NVDA": "S&P cut its credit rating to AA- with a negative outlook on Tuesday, citing weak controls and government export investigations.",
+  "CDNS": "Fell 13.9% Tuesday on fears the China export bill could reach chip design software; China was reported at about 16% of recent revenue.",
+  "SNPS": "Fell 10.7% Tuesday on the same China export bill fears; China was reported at about 10% of yearly revenue.",
+  "LRCX": "Fell 5.8% Tuesday; the China export bill passed by Congress (not yet signed) targets chipmaking tools.",
+  "KBH": "Quarterly orders fell 24% and it guided to lower first-quarter revenue than analysts expected, with thin margins.",
+  "FMC": "Suspended its dividend and withdrew its 2026 cash flow guidance; shares fell about 12% Tuesday.",
+  "SN": "The FDA is reviewing safety concerns about its Shark CryoGlow LED face masks; shares fell Tuesday."
  },
  "sources": [
-  "https://www.clickorlando.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/",
-  "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
-  "https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead",
-  "https://closinglook.substack.com/p/indexes-rise-as-staples-slide-dec",
-  "https://investrade.com/market-review-december-21-2026/",
-  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
-  "https://www.wpxi.com/news/business/congress-rushes/CMQKKBOUDA2GRDY3FDPW526X6Y/",
-  "https://startupfortune.com/a-nvidia-chip-bill-hit-kla-applied-materials-and-lam-research-hardest/",
-  "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/",
-  "https://www.icmarkets.com.au/blog/u-s-stock-futures-edge-higher-as-tech-rally-continues-22nd-december-2026-ic-markets/"
+  "https://pro.thestreet.com/stock-market-today/2026-12-22",
+  "https://www.swissinfo.ch/eng/stocks-fall-on-concern-over-chip-curbs,-oil-drops:-markets-wrap/92586361",
+  "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+  "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html",
+  "https://www.prnewswire.com/news-releases/kb-home-reports-2026-fourth-quarter-and-full-year-results-302973236.html",
+  "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII",
+  "https://www.benzinga.com/etfs/sector-etfs/26/12/64379115/9-of-11-sectors-rise-in-tuesday-trading-as-energy-leads",
+  "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
  ]
 }
