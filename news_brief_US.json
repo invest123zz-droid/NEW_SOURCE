@@ -1,46 +1,41 @@
 {
- "date": "2026-12-24",
- "headline": "Stocks rebounded Wednesday: S&P 500 +0.8% to 7,378, Dow above 50,000, Nasdaq +1.1%, as oil fell over 3% and the US-China truce was extended to July 10. Core inflation rose to 3.4%, so a January Fed hike is about 85% priced in. US markets close early today (1 pm ET) and are shut Friday.",
+ "date": "2026-12-25",
+ "headline": "US markets are shut for Christmas and reopen Monday. On Thursday the S&P 500 rose 0.7% to 7,431, its highest close since Nov 13, helped by the US-China truce extension. Trump then said he will sign the China chip bill, and Beijing threatens to respond. A January Fed hike is about 85% priced in.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No major new sector news. Jobless claims fell to 181,000, among the lowest since 1969, but a likely January Fed hike clouds business spending.",
+   "why": "No major new sector news. Jobless claims are very low at 181,000, but a January Fed hike, about 85% priced in, clouds business spending.",
    "stocks": []
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear telecom news. A 10-year Treasury yield near 5% keeps weighing on debt-heavy phone and cable companies.",
+   "why": "No clear telecom news. Thursday's gain in the communication group came from Meta and Alphabet, not phone companies, and a 10-year Treasury yield of 5.03% weighs on debt-heavy carriers.",
    "stocks": []
   },
   {
    "sector": "Consumer Durables",
    "view": "down",
-   "chance": "about 62% down, medium confidence",
-   "why": "November new home sales fell about 11% to a 562,000 yearly pace, the lowest since 2022, with mortgage rates above 7%. KB Home also reported a 24% drop in orders this week, and another Fed hike looks likely.",
+   "chance": "about 60% down, medium confidence",
+   "why": "Mortgage rates are still above 7%, November new home sales were the lowest since 2022, and KB Home's orders fell 24%. A likely January Fed hike gives housing little relief.",
    "stocks": []
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Staples rose about 0.45% Wednesday morning (PG, KO higher) and consumer spending beat forecasts, but income growth missed at 0.3% and core inflation is still 3.4%.",
-   "stocks": [
-    "PG",
-    "KO"
-   ]
+   "why": "Holiday spending held up (apparel sales +3% in Mastercard data), but 3.8% headline inflation squeezes shoppers. No clear direction.",
+   "stocks": []
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Consumer spending rose 0.4% in November, above forecast, and Disney hit its highest close in three years. Slower income growth and weak December consumer confidence pull the other way.",
-   "stocks": [
-    "DIS"
-   ]
+   "chance": "about 52% up, low confidence",
+   "why": "Mastercard data show restaurant sales up 6% this holiday season, before inflation. Higher rates and prices pull the other way.",
+   "stocks": []
   },
   {
    "sector": "Distribution Services",
@@ -51,19 +46,16 @@
   },
   {
    "sector": "Electronic Technology",
-   "view": "neutral",
-   "chance": "about 48% up, low confidence",
-   "why": "Chips rebounded (chip index +1.7%, Nvidia +4.4%) and the US-China truce was extended to July 10. But Trump has until Jan 1 to act on the China chip export bill, and either choice could move the group sharply.",
-   "stocks": [
-    "NVDA",
-    "AVGO"
-   ]
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "Trump said Thursday he will sign the bill limiting AI chip sales to China, and Beijing threatens countermeasures, possibly on rare earths. The chip index fell 0.9% while the market rose. Nvidia still gained 0.7%, so confidence is low.",
+   "stocks": []
   },
   {
    "sector": "Energy Minerals",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Oil fell more than 3% Wednesday to about $81 for US crude, after Trump signaled no near-term strikes on Iran and US stockpiles rose. Tanker attacks and Houthi claims against Saudi sites could reverse that quickly.",
+   "chance": "about 48% up, low confidence",
+   "why": "US crude settled near $80.93, little changed, after Wednesday's 3% drop. US stockpiles rose and a 2027 surplus is expected, but two tankers were attacked off Oman, so prices could jump either way.",
    "stocks": [
     "XOM",
     "CVX"
@@ -72,36 +64,33 @@
   {
    "sector": "Finance",
    "view": "neutral",
-   "chance": "about 47% up, low confidence",
-   "why": "Banks bounced Wednesday (Wells Fargo +1.4%), but the bank index fell over 20% from its August peak. Markets see roughly an 83-85% chance of a January Fed hike, which raises loan demand and credit worries.",
-   "stocks": []
+   "chance": "about 50% up, low confidence",
+   "why": "Financials rose about 1% Thursday and Bank of America gained 1.2%. But big banks fell about 20% from their summer highs, and most large banks expect more Fed hikes, which adds to loan worries.",
+   "stocks": [
+    "BAC"
+   ]
   },
   {
    "sector": "Health Services",
    "view": "neutral",
-   "chance": "about 53% up, low confidence",
-   "why": "Humana rose about 3% and UnitedHealth about 1% during Wednesday's session, but no clear news explains a lasting move.",
-   "stocks": [
-    "HUM",
-    "UNH"
-   ]
+   "chance": "about 50% up, low confidence",
+   "why": "Congress passed a health package with price transparency rules for hospitals and insurers and limits on drug benefit managers. It also delays Medicaid hospital payment cuts to 2028, so the effect is mixed.",
+   "stocks": []
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
-   "chance": "about 53% up, low confidence",
-   "why": "Health care was among Wednesday's midday leaders (+0.6%), with AbbVie, Merck and Amgen higher. This looks like a defensive move, not new sector news.",
+   "chance": "about 52% up, low confidence",
+   "why": "The FDA approved a new Gilead blood cancer therapy, which helps one company. There is no clear news for the whole sector.",
    "stocks": [
-    "ABBV",
-    "MRK",
-    "AMGN"
+    "GILD"
    ]
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Lower oil prices trim the case for more drilling, and SLB slipped Wednesday morning. No other clear news.",
+   "why": "Oil near $81 is steady but a supply surplus is expected in 2027, which limits the case for more drilling. No other clear news.",
    "stocks": []
   },
   {
@@ -114,8 +103,8 @@
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "The longer US-China truce keeps China's broad rare earth export limits suspended, and MP Materials gave up a big gain to close down 1.8%. Gold rose to about $3,640. The signals are mixed.",
+   "chance": "about 53% up, low confidence",
+   "why": "Rare earth shares rose late Thursday (MP Materials +3.7%) because China may answer the chip bill with export limits. Gold and copper also gained, but these moves rest on a threat, and a Fed hike would hurt gold.",
    "stocks": [
     "MP"
    ]
@@ -124,73 +113,76 @@
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Cheaper oil helps input costs, but durable goods orders fell 1.6% and FMC suspended its dividend this week. No clear direction.",
+   "why": "The US-China truce now runs to July 10, 2027, which helps trade, but it does not cover export controls and China is threatening countermeasures. No clear direction.",
    "stocks": []
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 52% up, low confidence",
-   "why": "Industrials gained about 1.3% Wednesday and the truce extension helps trade, but durable goods orders fell 1.6% in November, the first drop in six months.",
+   "why": "The six-month US-China truce extension helps exporters, and Generac jumped 6.4% Thursday. Falling November durable goods orders and possible rare earth limits pull the other way.",
    "stocks": [
-    "CAT"
+    "GNRC"
    ]
   },
   {
    "sector": "Retail Trade",
    "view": "up",
    "chance": "about 56% up, low confidence",
-   "why": "Big-store sales in the Redbook survey rose 11.6% from a year ago in the week to Dec 19, and November consumer spending beat forecasts. Higher rates and slow income growth keep confidence low.",
+   "why": "Mastercard says holiday sales rose 5.7% from Nov 1 to Dec 20, with online sales up 13.7%. Stifel also upgraded Dollar General. The sales figure is before inflation, and high rates remain a drag.",
    "stocks": [
+    "DG",
+    "AMZN",
     "WMT",
-    "COST",
-    "AMZN"
+    "COST"
    ]
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Anthropic jumped 10.9% Wednesday, but Cadence and Synopsys fell hard Tuesday on the unsigned China export bill. Yields near 5% also weigh on software values.",
-   "stocks": []
+   "chance": "about 51% up, low confidence",
+   "why": "Alphabet, Meta and Microsoft helped lift the market Thursday, and Anthropic gained 2.7%. A 10-year yield above 5% and possible Chinese retaliation over the chip bill limit the upside.",
+   "stocks": [
+    "GOOGL",
+    "META",
+    "MSFT"
+   ]
   },
   {
    "sector": "Transportation",
    "view": "neutral",
-   "chance": "about 52% up, low confidence",
-   "why": "Airlines rose Wednesday as oil fell more than 3% (Southwest +3.8%), and the US-China truce helps freight. New tanker attacks near Hormuz and Basra could push fuel costs back up.",
-   "stocks": [
-    "LUV"
-   ]
+   "chance": "about 50% up, low confidence",
+   "why": "Diesel fell to $4.99 a gallon from $5.15 a week ago and the truce helps freight. But diesel is still far above last year's $3.59, and tankers were attacked off Oman.",
+   "stocks": []
   },
   {
    "sector": "Utilities",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Utilities rose about 0.4% Wednesday morning, but a 10-year yield near 5% and a likely January Fed hike make bond-like stocks less attractive.",
+   "chance": "about 48% up, low confidence",
+   "why": "A 10-year yield of 5.03% and a likely January Fed hike make bond-like stocks less attractive. No clear sector news.",
    "stocks": []
   }
  ],
  "avoid": {
-  "LRCX": "Fell again Wednesday while other chip stocks rebounded; China was 35% of its September-quarter sales and the unsigned export bill targets chipmaking tools.",
-  "CDNS": "Fell 13.9% Tuesday on fears the China export bill could reach chip design software; Trump has until Jan 1 to act on it.",
-  "SNPS": "Fell 10.7% Tuesday on the same export bill fears, still unresolved.",
-  "NVDA": "S&P cut its credit rating to AA- on Tuesday; the shares won back 4.4% Wednesday, but the China export bill is undecided.",
-  "KBH": "Quarterly orders fell 24% with a weak margin outlook, and new home sales just hit their lowest since 2022.",
-  "FMC": "Suspended its dividend this week to protect cash and withdrew its cash flow guidance.",
-  "SN": "The FDA is reviewing the safety of its Shark CryoGlow LED face masks.",
-  "BIRK": "Fell about 23% on Dec 10 after forecasting only 5-6% growth for 2027 with excess inventory in the US."
+  "AMAT": "Trump says he will sign the China chip bill, which also pushes allies to limit chipmaking tool sales; China was about 27% of its fiscal 2026 revenue.",
+  "LRCX": "China was 35% of its September-quarter sales, and the chip bill Trump says he will sign raises the risk of tighter tool limits or Chinese retaliation.",
+  "CDNS": "Fell 13.9% Tuesday on fears the China chip bill could reach chip design software; Trump now says he will sign it.",
+  "SNPS": "Fell 10.7% Tuesday on the same chip bill fears; Trump now says he will sign it.",
+  "NBIS": "Cantor downgraded it this week, citing delays at its New Jersey and Pennsylvania sites and a revenue outlook below guidance.",
+  "COIN": "Keefe, Bruyette & Woods downgraded it this week and cut its target to $104 from $221, citing dependence on trading volume and a rich valuation.",
+  "KBH": "Quarterly orders fell 24% with a weak margin outlook, and new home sales are the lowest since 2022.",
+  "FMC": "Suspended its dividend this week to protect cash and withdrew its cash flow guidance."
  },
  "sources": [
-  "https://pro.thestreet.com/stock-market-today/2026-12-23",
-  "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
-  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-  "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-23",
-  "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/",
-  "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-  "https://www.benzinga.com/etfs/sector-etfs/26/12/64407528/8-of-11-sectors-rise-in-wednesday-trading-as-defensive-sectors-lead",
-  "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
-  "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease",
-  "https://kalkine.com/news/technology/lam-research-nasdaqlrcx-stock-trading-lower-today-as-chip-equipment-makers-miss-the-rebound"
+  "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+  "https://pro.thestreet.com/stock-market-today/2026-12-24",
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+  "https://strategitz.substack.com/p/global-markets-close-122426-trade",
+  "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+  "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/",
+  "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026",
+  "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+  "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
+  "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-nebius-coinbase-dollar-general-2026-12-24"
  ]
 }
