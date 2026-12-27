@@ -1,52 +1,51 @@
 {
- "date": "2026-12-25",
- "headline": "SGX is shut today for Christmas. The STI rose 0.4% to 4,825.70 in Thursday's half day and the S&P 500 gained 0.7%, helped by a six-month US-China truce extension. But Trump says he will sign the chip export bill, China warns of countermeasures, and US 10-year yields are near 5.03%.",
+ "date": "2026-12-28",
+ "headline": "SGX reopens after Christmas with the STI at 4,825.70, up 0.4% on Thursday. The S&P 500 gained 1.8% last week, but chip shares fell and Tokyo and Shanghai slipped on Friday. Watch the US chip bill signing, China's reply, new Gulf tanker attacks and US yields just above 5%.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No fresh telco news was found since Wednesday's close, so nothing changes the one-month picture.",
+   "why": "No fresh telco news was found since Thursday. DBS named Singtel in mid-December as a chance beyond the banks, but that is a broker view and not new news.",
    "stocks": [
-    "Z74",
-    "CC3"
+    "Z74"
    ]
   },
   {
    "sector": "Consumer Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Electronic Technology",
    "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Trump said he will sign the bill curbing AI chip and chip tool sales to China, and Beijing warns of countermeasures, possibly on rare earths. Demand is still strong and Nvidia rose on the day, so this is only a mild down view.",
+   "chance": "about 56% down, low confidence",
+   "why": "The US chip index fell 4.4% last week and Tokyo and Shenzhen tech shares slid on Friday. Trump says he will sign the China chip bill, with a deadline around 1-2 January, and Beijing promises countermeasures. AI demand is still strong, so this is a mild view.",
    "stocks": [
     "V03"
    ]
@@ -55,7 +54,7 @@
    "sector": "Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Brent settled little changed at $90.80. Trump ruled out immediate action on Iran and Gulf exports are recovering, but tankers are still being attacked. Prices can swing both ways.",
+   "why": "Brent last settled at $90.80 on Thursday. More tankers were hit off Saudi Arabia and near Hormuz since then, which could lift prices, but Gulf flows have recovered to about 70% of prewar levels and US stocks rose.",
    "stocks": [
     "RE4"
    ]
@@ -64,32 +63,31 @@
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "OCBC Research says property stocks look cheap after a sell-off and prefers Keppel and UOL. But US 10-year yields near 5.03% weigh on REITs and property, while firmer rates can help bank margins. Balanced.",
+   "why": "JPMorgan called the Singapore market drop overdone in mid-December, and higher rates can help bank income. But bank margins slipped last quarter, deposit costs are rising, and US 10-year yields just above 5% weigh on REITs. Balanced.",
    "stocks": [
     "D05",
     "O39",
     "U11",
-    "BN4",
-    "U14"
+    "C09"
    ]
   },
   {
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Seatrium jumped 7.4% on Wednesday, but the report read found no company announcement behind it. A price jump without news is not a reason to expect a month of gains.",
+   "why": "No confirmed new contract or company news was found since Thursday. Higher oil prices help offshore spending, but Middle East attacks add risk. No clear direction.",
    "stocks": [
     "5E2"
    ]
@@ -98,43 +96,43 @@
    "sector": "Miscellaneous",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Reuters reports China may restrict rare earth exports if the US chip bill becomes law, which could move metal prices. No SGX-listed name was tied to it in the reports read."
+   "why": "Reuters reported China is weighing tighter rare earth exports if the US chip bill becomes law, which could move metal prices. No decision is confirmed, and no SGX-listed name was tied to it in the reports read."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "A 2027 outlook says petrochemical makers may wait until at least 2030 for a real recovery because of oversupply. That is a long-running problem and not new for the coming month."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "Economists expect Singapore factory growth to slow in 2027 after a strong 2026, but the November PMI was still a healthy 51.5. The truce extension helps and the chip bill hurts, so no clear direction."
+   "why": "The US-China truce now runs to July 10, which helps trade. Possible Chinese rare earth limits could disrupt factories, and China's December factory survey is due Thursday after a weak 49.4 in November. No clear direction."
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear Singapore news for this sector since Wednesday's close. The US-China trade truce was extended to July 10 and the STI rose 0.4%, but US 10-year yields near 5.03% and a possible Chinese response to the chip bill keep the picture mixed."
+   "why": "No clear new Singapore news for this sector since Thursday's half day. A strong Wall Street week helps mood, but US 10-year yields just above 5% and a possible Chinese response to the US chip bill keep the one-month picture mixed."
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "US tech shares rose again on Thursday, but the chip bill and China's threatened response add risk. No SGX-listed name in this sector was seen in the reports read."
+   "why": "US shares rose 1.8% last week, but chip shares fell and China's threatened response to the chip bill adds risk. No SGX-listed name in this sector was seen in the reports read."
   },
   {
    "sector": "Transportation",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "The six-month US-China truce extension supports trade flows, but Brent near $91 keeps fuel dear and tanker attacks continue. No fresh Singapore Airlines news was found.",
+   "chance": "about 48% up, low confidence",
+   "why": "More tankers were hit in the Gulf over the holiday and Brent near $91 keeps fuel dear. Singapore Airlines' November passenger traffic rose only 0.5% on 2.9% more capacity. The US-China truce helps freight, so the view stays neutral.",
    "stocks": [
     "C6L"
    ]
@@ -143,27 +141,27 @@
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No confirmed new Sembcorp or utility news was found since Wednesday's close. US 10-year yields near 5.03% are a mild headwind for dividend stocks.",
+   "why": "No confirmed new Sembcorp or utility news was found since Thursday. US 10-year yields just above 5% are a mild headwind for dividend stocks.",
    "stocks": [
     "U96"
    ]
   }
  ],
  "avoid": {
-  "P40U": "Starhill Global REIT: tenant David Jones, now in receivership, owes about S$1.6 million in rent and will leave its Perth store on 30 December, and the manager is weighing its options.",
-  "UD1U": "IREIT Global: a German court ordered its subsidiaries to pay a former tenant about 7.5 million euros plus interest, which puts its payouts at risk.",
-  "AWX": "AEM: US rival Cohu sued it over alleged trade-secret theft; the shares have fallen sharply since and Jefferies cut its rating in December."
+  "P40U": "Starhill Global REIT: David Jones, in receivership with about S$1.6 million of arrears (covered by provisions and an allowance), leaves its store on 30 December and no replacement tenant was reported.",
+  "UD1U": "IREIT Global: a Berlin court ordered its subsidiaries to pay a former tenant about 7.5 million euros plus interest; it estimates the total at about 8.4 million euros.",
+  "AWX": "AEM: US rival Cohu is suing it over alleged trade-secret misuse, the shares fell sharply afterwards, and chip shares are under pressure from the US chip bill."
  },
  "sources": [
   "https://sg.finance.yahoo.com/news/singapore-shares-close-higher-ahead-043835574.html",
-  "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
-  "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
-  "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718",
-  "https://en.edaily.co.kr/news/eda202612255021/",
-  "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
-  "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026",
-  "https://longbridge.com/en/news/309645509",
-  "https://www.redhot.sg/ai-boom-to-cool-petrochemical-woes-to-persist-singapore-manufacturing-s-uneven-outlook-for-2027-753756.html",
-  "https://www.reitsweek.com/2026/12/starhill-global-reit-weighs-options-as-david-jones-arrears-reach-sgd1-6-million.html"
+  "https://levridge.substack.com/p/the-s-and-p-gained-18-this-week-chip",
+  "https://asymmetry.news/asia-close-december-25-2026/",
+  "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
+  "https://corp-intl.com/news/trump-chip-export-bill-china-countermeasures",
+  "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+  "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/",
+  "https://www.intellinews.com/singapores-banks-pay-up-for-deposits-as-their-shares-slide/",
+  "https://www.kucoin.com/news/flash/jpmorgan-sees-sti-decline-as-entry-point-for-singapore-stocks-in-2027",
+  "https://www.tipranks.com/news/company-announcements/starhill-global-reit-reports-david-jones-store-vacating-30-december-2026-with-approximately-s1-6-million-arrears"
  ]
 }
