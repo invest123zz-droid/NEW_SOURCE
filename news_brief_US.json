@@ -1,40 +1,40 @@
 {
- "date": "2026-12-29",
- "headline": "US stocks slipped Monday (S&P 500 -0.2%, Nasdaq -0.4%) after a US strike on Cuba and the China chip bill, but chip stocks recovered by the close. Futures are flat and Asian shares are up today. The 10-year yield is above 5%, oil is near $81, and Fed minutes come Wednesday.",
+ "date": "2026-12-30",
+ "headline": "US stocks fell a second day Tuesday (S&P 500 -0.3%, Nasdaq -0.6%) as Micron and Alphabet dropped. Futures are slightly higher today. The 10-year yield is near 5.06%, US crude is near $78, Fed minutes come at 2 pm New York time, and the China chip law is due to take effect Friday.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. A January Fed hike is about 83% priced in, which clouds business spending.",
+   "why": "No clear sector news. Markets put the chance of a January Fed hike at about 82 to 85%, which clouds business spending.",
    "stocks": []
   },
   {
    "sector": "Communications",
    "view": "neutral",
    "chance": "about 48% up, low confidence",
-   "why": "No clear telecom news. A 10-year Treasury yield of about 5.03 to 5.06% weighs on debt-heavy carriers.",
+   "why": "No clear telecom news. A 10-year Treasury yield near 5.06%, after touching 5.10% Tuesday, weighs on debt-heavy carriers.",
    "stocks": []
   },
   {
    "sector": "Consumer Durables",
    "view": "down",
    "chance": "about 60% down, medium confidence",
-   "why": "The 10-year yield is still above 5% and a January Fed hike is about 83% priced in, so mortgage and car loan costs stay high. Tesla fell 2% Monday. October home prices are due today.",
+   "why": "The average 30-year mortgage was 7.21% last week and home prices rose only 1.9% in the year to October, less than inflation. A likely January Fed hike keeps home and car loans expensive.",
    "stocks": []
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
-   "chance": "about 51% up, low confidence",
-   "why": "Consumer staples stocks rose slightly on Monday while the market fell, a mild sign of caution. No clear news that would last a month.",
+   "chance": "about 50% up, low confidence",
+   "why": "No clear sector news. Higher bond yields make steady dividend stocks a little less attractive.",
    "stocks": []
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
-   "chance": "about 48% up, low confidence",
-   "why": "Cruise lines closed about 2 to 3% lower after the US strike on Cuba. US cruises have not called at Cuba since 2019, so the harm may fade unless the conflict grows.",
+   "chance": "about 47% up, low confidence",
+   "why": "Travel stocks slipped again after the US strike on Cuba, though losses narrowed by the close (Norwegian Cruise -1.6%). Netflix fell 2.4%. The harm may fade unless the conflict grows.",
    "stocks": []
   },
   {
@@ -46,50 +46,54 @@
   },
   {
    "sector": "Electronic Technology",
-   "view": "neutral",
-   "chance": "about 47% up, low confidence",
-   "why": "The China chip bill is becoming law and China promises countermeasures, a real risk. But the chip index closed up 0.8% Monday and Asian chip stocks rebounded today, so much of it looks priced in. Changed from down yesterday.",
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "The China chip law is due to take effect Friday, China promises countermeasures, and Micron fell 4.5% on worries about Chinese rival CXMT. Samsung and SK Hynix fell 3 to 4% today. Much may be priced in. Changed from neutral.",
    "stocks": [
-    "ASML",
+    "MU",
+    "NVDA",
     "AVGO"
    ]
   },
   {
    "sector": "Energy Minerals",
    "view": "neutral",
-   "chance": "about 51% up, low confidence",
-   "why": "Two tankers were hit near Hormuz and Iran refuses talks unless sanctions end, holding US crude near $81. But natural gas fell almost 14% Monday on warm forecasts, which hurts gas producers.",
+   "chance": "about 49% up, low confidence",
+   "why": "US crude fell to about $78 after a reported 8.5 million barrel rise in stocks, and natural gas is near $2.70. But tanker attacks continue near Hormuz, and refiners rose about 3% Tuesday.",
    "stocks": [
-    "XOM",
-    "CVX"
+    "VLO",
+    "PSX",
+    "MPC"
    ]
   },
   {
    "sector": "Finance",
    "view": "neutral",
    "chance": "about 49% up, low confidence",
-   "why": "No clear new bank news. Fed minutes on Wednesday may show how many more hikes to expect. Higher rates help lending income but add to loan worries.",
+   "why": "No clear bank news. Fed minutes are due today at 2 pm New York time. Three weak Treasury auctions in two days push long yields up, which helps lending income but hurts bond holdings and loan demand.",
    "stocks": []
   },
   {
    "sector": "Health Services",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "The health package passed by Congress has mixed effects on hospitals and insurers. No clear new news since Monday.",
+   "why": "No clear new news for hospitals or insurers.",
    "stocks": []
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No news for the whole sector. Moderna fell about 6% Monday even after reporting positive results for a rare disease drug, following a very large gain this year.",
-   "stocks": []
+   "chance": "about 51% up, low confidence",
+   "why": "Moderna rose 6.9% after an appeals court ruled for it in a COVID vaccine patent case, but that is one company. Health care stocks as a group rose about 0.2% on a down day.",
+   "stocks": [
+    "MRNA"
+   ]
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Oil near $81 is steady, but the drop in natural gas to about $3 gives gas producers less reason to drill. No other clear news.",
+   "chance": "about 48% up, low confidence",
+   "why": "Oil has slipped to about $78 and natural gas to about $2.70, which gives producers less reason to drill. No other clear news.",
    "stocks": []
   },
   {
@@ -102,8 +106,8 @@
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
-   "chance": "about 54% up, low confidence",
-   "why": "USA Rare Earth rose 13% and Critical Metals 19% Monday on bets that China may limit rare earth exports. No new limit exists yet, so this could reverse fast. Gold fell about 1% to near $3,600.",
+   "chance": "about 53% up, low confidence",
+   "why": "Rare earth stocks rose again (USA Rare Earth +5%) on bets that China may limit exports, but no limit has been announced and this could reverse fast. Gold fell about 1.4% Tuesday to near $3,555.",
    "stocks": [
     "USAR",
     "MP"
@@ -112,75 +116,75 @@
   {
    "sector": "Process Industries",
    "view": "neutral",
-   "chance": "about 47% up, low confidence",
-   "why": "China is weighing its response to the chip bill, and Trump has said US farmers would be hurt. Cheaper natural gas helps chemical and fertiliser makers, so the picture is mixed.",
+   "chance": "about 48% up, low confidence",
+   "why": "China has not said how it will answer the chip law, and farm goods could be a target. Cheaper natural gas helps chemical and fertiliser makers, so the picture is mixed.",
    "stocks": []
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
    "chance": "about 47% up, low confidence",
-   "why": "The Dallas Fed factory index was -1.9 against 6.5 expected, and Chinese rare earth limits would hurt makers of motors and machines. Its production part improved, so the signal is mixed.",
+   "why": "No big new data. Possible Chinese rare earth limits would hurt makers of motors and machines, and higher borrowing costs weigh on equipment orders.",
    "stocks": []
   },
   {
    "sector": "Retail Trade",
-   "view": "up",
-   "chance": "about 54% up, low confidence",
-   "why": "Mastercard's holiday sales were up 5.7% before inflation, and Dollar Tree and Dollar General rose about 4% Monday. High rates and prices remain a drag, and there is no newer sales data yet.",
+   "view": "neutral",
+   "chance": "about 52% up, low confidence",
+   "why": "Holiday sales reported last week were solid (Mastercard: up 5.7% before inflation), but there is no newer data, payrolls fell by 6,000 in November and rates are rising. Changed from up.",
    "stocks": [
     "WMT",
-    "COST",
-    "DLTR"
+    "COST"
    ]
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
-   "chance": "about 48% up, low confidence",
-   "why": "Alphabet and Meta fell about 1% and Microsoft 0.6% Monday with no clear company reason. A 10-year yield above 5% keeps the cost of AI spending high, but futures are flat today.",
+   "chance": "about 47% up, low confidence",
+   "why": "Alphabet fell 1.6% after saying a hacker copied code from two Gemini models; it says no customer data was reached. Security stocks rose on the news (Okta +5%). High yields keep AI spending costly.",
    "stocks": [
     "GOOGL",
-    "META",
-    "MSFT"
+    "OKTA",
+    "FTNT"
    ]
   },
   {
    "sector": "Transportation",
    "view": "neutral",
-   "chance": "about 47% up, low confidence",
-   "why": "Airlines slipped Monday after the US strike on Cuba closed Cuban airspace to US carriers. Tanker attacks near Hormuz keep fuel and shipping risk high. The effect may be short unless the conflict grows.",
+   "chance": "about 48% up, low confidence",
+   "why": "Airlines slipped a little more after US airspace limits near Cuba were extended (American -0.7%). Cheaper oil helps fuel costs, while tanker attacks near Hormuz keep shipping risk high.",
    "stocks": []
   },
   {
    "sector": "Utilities",
    "view": "neutral",
-   "chance": "about 47% up, low confidence",
-   "why": "A 10-year yield of about 5.03 to 5.06% and a likely January Fed hike make bond-like stocks less attractive. No clear sector news.",
+   "chance": "about 46% up, low confidence",
+   "why": "A 10-year yield near 5.06% and a likely January Fed hike make bond-like stocks less attractive. No clear sector news.",
    "stocks": []
   }
  ],
  "avoid": {
-  "AMAT": "The China chip bill covers chipmaking tools and China was about 27% of its fiscal 2026 revenue; the stock rose 2% Monday, but China's response is still to come.",
-  "LRCX": "China was 35% of its September-quarter sales and the chip bill raises the risk of tighter limits or retaliation; the stock rose 4% Monday, so some of this is priced in.",
-  "CDNS": "Fell 13.9% last Tuesday on fears the China chip bill could reach chip design software; the bill is now becoming law.",
-  "SNPS": "Fell 10.7% last Tuesday on the same chip bill fears; the bill is now becoming law.",
-  "NBIS": "Cantor downgraded it last week, citing delays at its New Jersey and Pennsylvania sites and a revenue outlook below guidance.",
-  "COIN": "Downgraded by Keefe, Bruyette & Woods last week, said Monday a hack took a small amount of company cash, and fell about 4%.",
-  "KBH": "Quarterly orders fell 24% with a weak margin outlook, and new home sales are the lowest since 2022.",
-  "FMC": "Suspended its dividend last week to protect cash and withdrew its cash flow guidance.",
+  "MU": "Fell 4.5% Tuesday, its sixth straight drop, after the Pentagon took Chinese memory rival CXMT off its military list and with the China chip law due Friday.",
+  "LRCX": "China was 35% of its September-quarter sales and the chip law raises the risk of tighter limits or retaliation; the stock fell 2.5% Tuesday.",
+  "AMAT": "The China chip law covers chipmaking tools and China was about 27% of its fiscal 2026 revenue; China's response is still to come.",
+  "CDNS": "Fell 13.9% on 22 December on fears the China chip law could reach chip design software; the law is due to take effect Friday.",
+  "SNPS": "Fell 10.7% on 22 December on the same chip law fears; the law is due to take effect Friday.",
+  "NBIS": "Cantor downgraded it in the week of 21 December, citing delays at its New Jersey and Pennsylvania sites and a revenue outlook below guidance.",
+  "COIN": "Downgraded by Keefe, Bruyette & Woods in the week of 21 December, and said Monday a hack took a small amount of company cash.",
+  "KBH": "Quarterly orders fell 24% with a weak margin outlook, and mortgage rates are still above 7%.",
+  "FMC": "Suspended its dividend in the week of 21 December to protect cash and withdrew its cash flow guidance.",
   "PRAX": "The FDA rejected its epilepsy drug relutrigine on 18 December, saying the evidence does not yet show it works well enough."
  },
  "sources": [
-  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-  "https://pro.thestreet.com/stock-market-today/2026-12-28",
-  "https://www.schwab.com/learn/story/stock-market-update-open",
-  "https://www.news4jax.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/",
-  "https://features.financialjuice.com/2026/12/29/tech-leads-stocks-higher-treasuries-fall-asia-market-wrap/",
-  "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
-  "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/",
-  "https://boereport.com/2026/12/28/us-natgas-futures-sink-to-near-eight-week-low-on-bearish-weather-forecasts/",
-  "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-28",
-  "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19"
+  "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+  "https://pro.thestreet.com/stock-market-today/2026-12-29",
+  "https://www.news4jax.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/",
+  "https://rockandturner.substack.com/p/tue-dec-29-2026-the-market-today",
+  "https://www.benzinga.com/markets/tech/26/12/64469744/micron-sk-hynix-shares-slide-as-pentagon-removes-chinese-biggest-dram-chipmaker-cxmt-from-military-blacklist",
+  "https://corp-intl.com/news/trump-chip-export-bill-china-countermeasures",
+  "https://ceo.com.pl/en/us-home-prices-case-shiller-october-2026/",
+  "https://tradingeconomics.com/commodity/crude-oil",
+  "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
  ]
 }
