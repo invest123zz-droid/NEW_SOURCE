@@ -1,18 +1,18 @@
 {
- "date": "2026-12-31",
- "headline": "The STI fell 0.6% to 4,858.02 on Wednesday as all three banks slipped, while Seatrium jumped 9.8% on a S$3 billion LNG contract. Overnight the S&P 500 fell 0.8%, its third daily loss. Brent dropped to $87.03. Markets see about 85% odds of a US rate rise in January. New US chip curbs start on Friday.",
+ "date": "2027-01-01",
+ "headline": "SGX is closed today for New Year. The STI ended 2026 down 0.2% at 4,846.56, up 4.3% for the year. Overnight the S&P 500 fell 0.9%, a fourth daily loss. Brent jumped to $90.33 on talk of new US strikes on Iran, and US 10-year yields hit 5.20%. Singapore's Q4 GDP estimate is due on Monday.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 48% up, low confidence",
+   "why": "No clear new Singapore news for this sector was found. SGX is closed today, US shares fell a fourth day and US 10-year yields rose to 5.20%, so the one-month picture stays mixed with a slight lean down."
   },
   {
    "sector": "Communications",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No fresh Singtel or other telco news was found. US 10-year yields near 5.06% and a likely January US rate rise are a mild drag on dividend stocks.",
+   "chance": "about 48% up, low confidence",
+   "why": "No fresh Singtel or other telco news was found. US 10-year yields jumped to 5.20% and a January US rate rise is about 85% priced in, a mild drag on dividend stocks.",
    "stocks": [
     "Z74"
    ]
@@ -20,14 +20,14 @@
   {
    "sector": "Consumer Durables",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 48% up, low confidence",
+   "why": "No clear new Singapore news for this sector was found. SGX is closed today, US shares fell a fourth day and US 10-year yields rose to 5.20%, so the one-month picture stays mixed with a slight lean down."
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 49% up, low confidence",
-   "why": "Thai Beverage fell 2.4% on Wednesday, the weakest STI stock, giving back Tuesday's 2.4% rise. No company news was found behind either move, so there is no clear direction.",
+   "why": "Thai Beverage rose slightly on Thursday after Wednesday's 2.4% fall. No company news was found behind either move, so there is no clear direction.",
    "stocks": [
     "Y92"
    ]
@@ -35,20 +35,20 @@
   {
    "sector": "Consumer Services",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 47% up, low confidence",
+   "why": "Airline and cruise shares were among the biggest US losers on Thursday as oil jumped, and dearer travel would hurt tourism. No Singapore company news was found, so only a slight lean down."
   },
   {
    "sector": "Distribution Services",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 48% up, low confidence",
+   "why": "No clear new Singapore news for this sector was found. SGX is closed today, US shares fell a fourth day and US 10-year yields rose to 5.20%, so the one-month picture stays mixed with a slight lean down."
   },
   {
    "sector": "Electronic Technology",
    "view": "neutral",
    "chance": "about 46% up, low confidence",
-   "why": "Nvidia fell 2.5% in a broad US sell-off. The US law curbing advanced AI chip sales to China starts on 1 January and China has promised to respond, though advisers expect small first steps. A slight lean down, but much of this is already known.",
+   "why": "The US law curbing advanced AI chip sales to China starts today and US technology shares fell again. Against that, AI demand has driven Singapore's strong growth. China's reply is expected to start small, so only a slight lean down.",
    "stocks": [
     "V03"
    ]
@@ -56,8 +56,8 @@
   {
    "sector": "Energy Minerals",
    "view": "neutral",
-   "chance": "about 46% up, low confidence",
-   "why": "Brent settled 2.6% lower at $87.03 after US crude stocks rose by about 5 million barrels, even with more ship attacks in the Middle East. US-Iran talks are deadlocked, so prices could still jump. A slight lean down only.",
+   "chance": "about 53% up, low confidence",
+   "why": "Brent jumped to $90.33 on reports that the US is weighing new strikes on Iran. No decision was reported, similar threats were dropped before, and analysts expect a 2027 oil surplus averaging about $82. A slight lean up only.",
    "stocks": [
     "RE4"
    ]
@@ -65,8 +65,8 @@
   {
    "sector": "Finance",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "DBS fell 0.7%, OCBC 1.2% and UOB 0.8% on Wednesday. Fed minutes say more rate rises are likely to be needed, and markets see about 85% odds of one in January. That can help bank income but hurts REITs, so the sector is mixed.",
+   "chance": "about 47% up, low confidence",
+   "why": "US 10-year yields jumped to 5.20% and a January US rate rise is about 85% priced in. That can help bank income but clearly hurts REITs. DBS, OCBC and UOB closed slightly lower on Thursday. Mixed, with a slight lean down.",
    "stocks": [
     "D05",
     "O39",
@@ -77,20 +77,20 @@
   {
    "sector": "Health Services",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 48% up, low confidence",
+   "why": "No clear new Singapore news for this sector was found. SGX is closed today, US shares fell a fourth day and US 10-year yields rose to 5.20%, so the one-month picture stays mixed with a slight lean down."
   },
   {
    "sector": "Health Technology",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 48% up, low confidence",
+   "why": "No clear new Singapore news for this sector was found. SGX is closed today, US shares fell a fourth day and US 10-year yields rose to 5.20%, so the one-month picture stays mixed with a slight lean down."
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
-   "chance": "about 53% up, low confidence",
-   "why": "Seatrium won a contract worth over S$3 billion for a Mexico LNG project and rose 9.8% to S$1.57, after touching S$1.73. The project still lacks a final investment decision and the news is largely priced in, so only a slight lean up.",
+   "chance": "about 51% up, low confidence",
+   "why": "Marine and energy stocks gave back some gains on Thursday after Seatrium's 9.8% jump on its Mexico LNG contract. That project still lacks a final investment decision, and the news is largely priced in.",
    "stocks": [
     "5E2"
    ]
@@ -98,26 +98,26 @@
   {
    "sector": "Miscellaneous",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 48% up, low confidence",
+   "why": "No clear new Singapore news for this sector was found. SGX is closed today, US shares fell a fourth day and US 10-year yields rose to 5.20%, so the one-month picture stays mixed with a slight lean down."
   },
   {
    "sector": "Non-Energy Minerals",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "Rare earths are seen as China's main bargaining chip against the new US chip law, but its first steps are expected to be small. No SGX-listed name was tied to this in the reports read."
+   "chance": "about 50% up, low confidence",
+   "why": "A 15% US tariff on refined copper was due to start today and lifted US copper miners. China's factory index was still below 50, which points to soft metal demand. No SGX-listed name was tied to this in the reports read."
   },
   {
    "sector": "Process Industries",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "No new company news was found. Brent's fall to $87.03 eases raw material costs a little, but one day's move is not enough for a one-month view."
+   "chance": "about 47% up, low confidence",
+   "why": "Brent's jump to $90.33 raises raw material costs, and China's factory index stayed below 50 in December. No new company news was found, and oil could fall back quickly, so only a slight lean down."
   },
   {
    "sector": "Producer Manufacturing",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Yangzijiang Maritime rose 2.6% on Wednesday, but no company news was found behind it. China's reply to the US chip law and weaker US technology shares are the main risks.",
+   "chance": "about 49% up, low confidence",
+   "why": "China's official factory index edged up to 49.5 in December from 49.4, still a small contraction. China's reply to the US chip law and weaker global shares are the main risks. No new company news was found.",
    "stocks": [
     "BS6"
    ]
@@ -125,20 +125,20 @@
   {
    "sector": "Retail Trade",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear new Singapore news for this sector was found. The STI's 0.6% fall on Wednesday came in thin year-end trading, and a likely US rate rise in January keeps the one-month picture mixed."
+   "chance": "about 48% up, low confidence",
+   "why": "No clear new Singapore news for this sector was found. SGX is closed today, US shares fell a fourth day and US 10-year yields rose to 5.20%, so the one-month picture stays mixed with a slight lean down."
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
    "chance": "about 48% up, low confidence",
-   "why": "The Nasdaq fell 0.8% on Wednesday with technology shares leading a third day of US losses. US cybersecurity shares rose, but no SGX-listed name in this sector was seen in the reports read."
+   "why": "The Nasdaq fell 1.0% on Thursday. Singapore's prime minister said December had more cyber incidents than the previous four months combined, which may lift security spending, but no SGX-listed name was tied to it."
   },
   {
    "sector": "Transportation",
    "view": "neutral",
-   "chance": "about 51% up, low confidence",
-   "why": "Brent's 2.6% fall to $87.03 helps airline fuel bills a little, but more ship attacks near Hormuz and Saudi Arabia keep shipping risk high. No new company news was found, so no clear direction.",
+   "chance": "about 45% up, low confidence",
+   "why": "Oil's jump raises airline fuel bills, and US airline shares fell on Thursday. Ship mines and attacks near Hormuz keep shipping risk high, though that can also lift freight rates. A lean down, but oil could reverse on any Iran news.",
    "stocks": [
     "C6L",
     "S56"
@@ -148,28 +148,29 @@
    "sector": "Utilities",
    "view": "neutral",
    "chance": "about 49% up, low confidence",
-   "why": "No new Sembcorp or utility news was found. US 10-year yields near 5.06% and a likely January US rate rise are a mild headwind for dividend stocks.",
+   "why": "Singapore's household power tariff rises 7.3% from today, but this mainly passes on higher gas costs. Higher US yields hurt dividend stocks. Separately, SIIC Environment's controlling shareholder has proposed taking it private.",
    "stocks": [
-    "U96"
+    "U96",
+    "BHK"
    ]
   }
  ],
  "avoid": {
-  "P40U": "Starhill Global REIT: receivers said David Jones would leave its Perth building on 30 December, owing about S$1.6 million in rent, and the landlord is still weighing its options.",
+  "P40U": "Starhill Global REIT: tenant David Jones was due to leave its Perth building on 30 December owing about S$1.6 million in rent, and the REIT has warned its payout could fall.",
   "AWX": "AEM: US rival Cohu is suing it over alleged trade-secret misuse, its shares have fallen sharply since, and the new US chip law adds risk.",
   "UD1U": "IREIT Global: a Berlin court ordered its subsidiaries to pay a former tenant about 7.5 million euros plus interest, which puts its payouts at risk.",
   "F10": "FJ Benjamin: it asked SGX for more time to publish its FY2026 results (by 15 January) and hold its annual meeting (10 February)."
  },
  "sources": [
-  "https://longbridge.com/en/news/310065943",
-  "https://bbrw.com/seatrium-gains-s1-billion-in-market-value-after-lng-deal/",
-  "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal",
-  "https://longbridge.com/en/news/310014204",
-  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
-  "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-  "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1",
-  "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-  "https://theedgemalaysia.com/node/831518",
-  "https://www.reitsweek.com/2026/12/ireit-faces-legal-bill-after-losing-court-fight-with-former-tenant.html"
+  "https://longbridge.com/en/news/310141017",
+  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+  "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo",
+  "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+  "https://globaleye24.com/news/treasury-yields-and-dollar-surge-at-year-end-lifting-rate-hike-bets-7836",
+  "https://news.cgtn.com/news/2026-12-31/news-1TjEda79LS8/p.html",
+  "https://whtc.com/2026/12/31/singapore-pm-says-economy-grew-faster-than-expected-despite-challenges/",
+  "https://www.intellinews.com/singapore-power-tariff-rises-7-3-as-gulf-fuel-costs-reach-households/",
+  "https://longbridge.com/en/news/310122342",
+  "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/"
  ]
 }
