@@ -1,40 +1,40 @@
 {
- "date": "2026-12-31",
- "headline": "US stocks fell a third day Wednesday (S&P 500 -0.8%, Nasdaq -0.8%) as Fed minutes pointed to more rate hikes. Futures are slightly lower. Oil is up almost 4% on a report of possible US strikes on Iran, and copper is jumping on a new 15% US tariff. Last trading day of 2026; markets close Friday.",
+ "date": "2027-01-01",
+ "headline": "US markets are closed today for New Year; they reopen Monday 4 January. The S&P 500 fell 0.9% Thursday, its fourth daily loss, but rose 6.1% in 2026. Brent oil jumped 7% to about $90 on Iran strike talk, the 10-year yield hit about 5.2%, and a 15% US copper tariff starts today.",
  "sectors": [
   {
    "sector": "Commercial Services",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "No clear sector news. Fed minutes showed almost all officials expect more rate hikes, and the Chicago business index fell to 53.9 from 57.4, which clouds business spending.",
+   "chance": "about 48% up, low confidence",
+   "why": "No clear sector news. Weekly jobless claims stayed low at 188,000, a sign of a firm economy, but that also keeps the Fed on course for more rate hikes.",
    "stocks": []
   },
   {
    "sector": "Communications",
    "view": "neutral",
-   "chance": "about 47% up, low confidence",
-   "why": "No clear telecom news. The 10-year Treasury yield rose to about 5.12% this morning, which weighs on debt-heavy carriers.",
+   "chance": "about 46% up, low confidence",
+   "why": "No clear telecom news. The 10-year Treasury yield jumped to about 5.2%, which weighs on debt-heavy carriers.",
    "stocks": []
   },
   {
    "sector": "Consumer Durables",
    "view": "down",
-   "chance": "about 61% down, medium confidence",
-   "why": "Lennar fell 4.2% Wednesday to its lowest close since July 2020. The last weekly 30-year mortgage average was 7.21%, and the Fed minutes point to more hikes, which keeps home and car loans expensive.",
+   "chance": "about 62% down, medium confidence",
+   "why": "The 30-year mortgage average rose to 7.25%, a six-week high, and bond yields jumped again. The US is also raising tariffs on Canadian cars and core auto parts to 35% from 25%, which adds cost for carmakers.",
    "stocks": []
   },
   {
    "sector": "Consumer Non-Durables",
    "view": "neutral",
    "chance": "about 50% up, low confidence",
-   "why": "No clear sector news. Higher bond yields make steady dividend stocks a little less attractive, but these stocks often hold up better in weak markets.",
+   "why": "No clear sector news. Higher bond yields make steady dividend stocks less attractive, but these stocks often hold up better in weak markets.",
    "stocks": []
   },
   {
    "sector": "Consumer Services",
    "view": "neutral",
-   "chance": "about 46% up, low confidence",
-   "why": "Skydance fell about 6% in a merger document dispute. Travel stocks face dearer oil and the possible new US strikes on Iran, though most Cuba airspace limits were eased. Mixed and may fade.",
+   "chance": "about 44% up, low confidence",
+   "why": "Cruise lines fell with the oil jump on Thursday (Norwegian about -5%, Carnival -4%). Dearer fuel hurts travel, but Trump says new Iran strikes are not imminent, so it could reverse. Media and restaurants had no clear news.",
    "stocks": []
   },
   {
@@ -47,8 +47,8 @@
   {
    "sector": "Electronic Technology",
    "view": "down",
-   "chance": "about 56% down, low confidence",
-   "why": "The US chip export law takes effect around 1 to 2 January. Nvidia fell 2.5% and the chip fund SMH 1.6% Wednesday. Bloomberg reports China will likely start with small retaliation, so much may be priced in.",
+   "chance": "about 57% down, low confidence",
+   "why": "The US law barring top AI chip sales to China takes effect around 1 to 2 January. The chip index fell 1.6% Thursday. China's rare earth truce is reported to expire 10 January. No Chinese step is announced yet, so much may be priced in.",
    "stocks": [
     "NVDA",
     "AVGO",
@@ -58,19 +58,20 @@
   {
    "sector": "Energy Minerals",
    "view": "up",
-   "chance": "about 55% up, low confidence",
-   "why": "US crude jumped almost 4% to about $79 on a report that Trump is weighing major strikes on Iran, with Hormuz still disrupted. No decision is made and US stocks rose 5 million barrels, so it could reverse. Changed from neutral.",
+   "chance": "about 56% up, low confidence",
+   "why": "Brent rose 7% to $90.33 and US crude 5.9% to $80.87 as Trump weighs new strikes on Iran. He later said they are not imminent, holiday trading was thin, and energy stocks barely rose, so it could reverse.",
    "stocks": [
     "XOM",
     "CVX",
-    "OXY"
+    "OXY",
+    "EOG"
    ]
   },
   {
    "sector": "Finance",
    "view": "neutral",
-   "chance": "about 48% up, low confidence",
-   "why": "Fed minutes showed almost all officials expect more hikes, and markets put a January hike at about 85%. Higher rates help lending income but hurt bond holdings and loan demand.",
+   "chance": "about 47% up, low confidence",
+   "why": "Financials held up fairly well Thursday. The 2-year yield rose to 4.98% and traders expect more Fed hikes, which helps lending income but hurts bond holdings, loan demand and property stocks.",
    "stocks": []
   },
   {
@@ -83,17 +84,15 @@
   {
    "sector": "Health Technology",
    "view": "neutral",
-   "chance": "about 52% up, low confidence",
-   "why": "Abbott rose 4.2% after Medicare raised its payment for the Cologuard Plus test, but that is one company. Health care fell least of the sectors Wednesday. US drugs are a possible target if China retaliates.",
-   "stocks": [
-    "ABT"
-   ]
+   "chance": "about 50% up, low confidence",
+   "why": "No clear new sector news. Advisers in China name trade cases against US drugs as one possible mild answer to the chip law, but nothing is announced.",
+   "stocks": []
   },
   {
    "sector": "Industrial Services",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Oil's jump to about $79 helps drillers if it lasts, but it rests on an Iran report with no final decision, and US crude stocks are rising.",
+   "chance": "about 52% up, low confidence",
+   "why": "US crude near $81 helps drillers and oil service firms if it lasts, but it rests on an Iran decision that has not been made.",
    "stocks": []
   },
   {
@@ -106,8 +105,8 @@
   {
    "sector": "Non-Energy Minerals",
    "view": "up",
-   "chance": "about 56% up, low confidence",
-   "why": "A 15% US tariff on refined copper starts 1 January and rises to 30% in 2028. New York copper jumped up to 18% and Freeport about 10% overnight. Much is priced in and countries may win exemptions. Changed from neutral.",
+   "chance": "about 55% up, low confidence",
+   "why": "The 15% US tariff on refined copper starts 1 January and rises to 30% in 2028. New York copper rose about 10%, Freeport 12.5% and Southern Copper 4.5% Thursday. After such a jump much is already priced in.",
    "stocks": [
     "FCX",
     "SCCO"
@@ -117,75 +116,70 @@
    "sector": "Process Industries",
    "view": "neutral",
    "chance": "about 47% up, low confidence",
-   "why": "Advisers in China name US farm purchases as one possible target of retaliation over the chip law, but expect small first steps. Dearer oil raises chemical makers' costs.",
+   "why": "Dearer oil raises chemical makers' costs, and advisers in China name US farm purchases as one possible target of retaliation over the chip law. Nothing is announced yet.",
    "stocks": []
   },
   {
    "sector": "Producer Manufacturing",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "The new copper tariff could raise costs for makers of electrical gear and machines, and possible Chinese rare earth curbs add risk. The Chicago business index slowed to 53.9 but still shows growth.",
+   "view": "down",
+   "chance": "about 55% down, low confidence",
+   "why": "Industrials fell most of all sectors Thursday (about -1.5%). The copper tariff raises costs for heavy copper users: Carrier fell 4.3% and Lennox 4.2%. Chinese rare earth limits are a further risk. Changed from neutral.",
    "stocks": []
   },
   {
    "sector": "Retail Trade",
    "view": "neutral",
-   "chance": "about 50% up, low confidence",
-   "why": "Redbook same-store sales rose 12.1% from a year earlier in the week to 26 December, but Target and Walmart have fallen almost 6% since Thanksgiving. More rate hikes and dearer fuel could squeeze shoppers.",
-   "stocks": [
-    "WMT",
-    "TGT"
-   ]
+   "chance": "about 47% up, low confidence",
+   "why": "No clear new sector news. Rising fuel prices and a 7.25% mortgage rate could squeeze shoppers, while low jobless claims support spending.",
+   "stocks": []
   },
   {
    "sector": "Technology Services",
    "view": "neutral",
-   "chance": "about 49% up, low confidence",
-   "why": "Security stocks rose again (Okta +4.8%, CrowdStrike +3.4%) after the theft of Google AI code, but they have run up fast. Alphabet fell 1.2% and high yields make AI spending costlier.",
-   "stocks": [
-    "CRWD",
-    "OKTA",
-    "GOOGL"
-   ]
+   "chance": "about 45% up, low confidence",
+   "why": "Oracle fell for a fourth day on worries about debt-funded AI spending and its reliance on OpenAI, and tech funds fell about 1.3% Thursday. Yields near 5.2% make AI spending costlier, but the worry is centred on a few names.",
+   "stocks": []
   },
   {
    "sector": "Transportation",
-   "view": "neutral",
-   "chance": "about 45% up, low confidence",
-   "why": "The almost 4% jump in oil raises fuel costs, and new strikes on Iran would disrupt shipping further. Most US flight limits over Cuba were eased Tuesday, which helps airlines a little.",
+   "view": "down",
+   "chance": "about 57% down, low confidence",
+   "why": "The oil jump hit airlines Thursday: JetBlue fell 13%, Frontier 10% and United 4%. Ships are also reported hit near Hormuz. It could reverse if strikes on Iran do not happen. Changed from neutral.",
    "stocks": []
   },
   {
    "sector": "Utilities",
    "view": "down",
-   "chance": "about 55% down, low confidence",
-   "why": "Utilities fell about 1.3% Wednesday. A 10-year yield near 5.12% and Fed minutes pointing to more hikes make bond-like stocks less attractive. Changed from neutral.",
+   "chance": "about 56% down, low confidence",
+   "why": "The 10-year yield jumped to about 5.2%, its highest year-end level since 1999, and traders expect more Fed hikes in early 2027. That makes bond-like stocks less attractive.",
    "stocks": []
   }
  ],
  "avoid": {
-  "LEN": "Fell 4.2% Wednesday to its lowest close since July 2020, after cutting profit forecasts and drawing analyst downgrades this month.",
-  "MU": "Fell 4.5% Tuesday after the Pentagon took Chinese memory rival CXMT off its military list, with the China chip law taking effect around 1 to 2 January.",
+  "ORCL": "Fell for a fourth day by Thursday on worries about heavy AI spending, negative cash flow and a report that key customer OpenAI missed revenue targets.",
+  "JBLU": "Fell 13.1% Thursday as the oil jump raised fuel costs; another rise in oil would hurt again.",
+  "LEN": "Hit its lowest close since July 2020 on Wednesday after cutting profit forecasts and drawing downgrades in December; mortgage rates rose again to 7.25%.",
+  "MU": "Fell for a ninth day in a row Thursday, after the Pentagon took Chinese memory rival CXMT off its military list and with the China chip law starting.",
   "LRCX": "China was 35% of its September-quarter sales and the chip law raises the risk of tighter limits or retaliation.",
   "AMAT": "The China chip law covers chipmaking tools and China was about 27% of its fiscal 2026 revenue; China's response is still to come.",
   "CDNS": "Fell 13.9% on 22 December on fears the China chip law could reach chip design software; the law takes effect around 1 to 2 January.",
   "SNPS": "Fell 10.7% on 22 December on the same chip law fears; the law takes effect around 1 to 2 January.",
   "NBIS": "Cantor downgraded it in the week of 21 December, citing delays at its New Jersey and Pennsylvania sites and a revenue outlook below guidance.",
-  "COIN": "Downgraded by Keefe, Bruyette & Woods in the week of 21 December, and said Monday a hack took a small amount of company cash.",
-  "KBH": "Quarterly orders fell 24% with a weak margin outlook, and mortgage rates are still above 7%.",
+  "COIN": "Downgraded by Keefe, Bruyette & Woods in the week of 21 December, and said on 28 December a hack took a small amount of company cash.",
+  "KBH": "Quarterly orders fell 24% with a weak margin outlook, and the average mortgage rate has risen to 7.25%.",
   "FMC": "Suspended its dividend in the week of 21 December to protect cash and withdrew its cash flow guidance.",
   "PRAX": "The FDA rejected its epilepsy drug relutrigine on 18 December, saying the evidence does not yet show it works well enough."
  },
  "sources": [
-  "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-  "https://pro.thestreet.com/stock-market-today/2026-12-30",
-  "https://www.swissinfo.ch/eng/oil-jumps-on-iran-report,-copper-surges-on-tariffs:-markets-wrap/92616744",
-  "https://www.business-standard.com/world-news/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1-126123100228_1.html",
-  "https://invezz.com/news/2026/12/31/trumps-surprise-copper-tariffs-send-mining-stocks-soaring/",
-  "https://www.brecorder.com/news/40456135/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
-  "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
-  "https://investrade.com/market-review-december-30-2026/",
-  "https://www.ic.com/blog/stock-futures-steady-as-wall-street-extends-losses-31th-december-2026-ic/",
-  "https://finance.yahoo.com/real-estate/articles/len-dhi-phm-stock-focus-204145562.html"
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+  "https://pro.thestreet.com/stock-market-today/2026-12-31",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
+  "https://bdnews24.com/business/vffw7a1k3j",
+  "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html",
+  "https://world.storm.mg/articles/1196227",
+  "https://finance.yahoo.com/news/us-raises-tariff-canadian-autos-003026960.html",
+  "https://www.globenewswire.com/news-release/2026/12/31/3428921/0/en/mortgage-rates-average-7-25.html",
+  "https://invezz.com/news/2026/12/31/why-oracle-stock-is-down-today/"
  ]
 }
